@@ -37321,5 +37321,374 @@
         []
       ]
     }
+  },
+  "2026-11-30": {
+    "list": {
+      "id": "list_premier_league_stat_interceptions_2022_23_10",
+      "category": "PREMIER_LEAGUE",
+      "format": "LIST",
+      "prompt": "Name the top 5 players with the most interceptions in the Premier League in the 2022/23 season.",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/stats",
+        "retrievedAt": "2026-09-03T03:48:51.222Z"
+      },
+      "answers": [
+        {
+          "fullName": "Declan Rice",
+          "lastName": "Rice",
+          "value": 63,
+          "rank": 1
+        },
+        {
+          "fullName": "Moisés Caicedo",
+          "lastName": "Caicedo",
+          "value": 56,
+          "rank": 2
+        },
+        {
+          "fullName": "Cheick Doucouré",
+          "lastName": "Doucouré",
+          "value": 56,
+          "rank": 3
+        },
+        {
+          "fullName": "Idrissa Gueye",
+          "lastName": "Gueye",
+          "value": 56,
+          "rank": 4
+        },
+        {
+          "fullName": "James Ward-Prowse",
+          "lastName": "Ward-Prowse",
+          "value": 55,
+          "rank": 5
+        }
+      ]
+    },
+    "career": {
+      "id": "career_morgan_gibbs_white",
+      "category": "PREMIER_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 157,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Morgan_Gibbs-White",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "2017–2022",
+          "club": "Wolverhampton Wanderers",
+          "appearances": 68,
+          "goals": 1
+        },
+        {
+          "years": "2020–2021",
+          "club": "Swansea City",
+          "appearances": 5,
+          "goals": 1,
+          "loan": true
+        },
+        {
+          "years": "2021–2022",
+          "club": "Sheffield United",
+          "appearances": 35,
+          "goals": 11,
+          "loan": true
+        },
+        {
+          "years": "2022–",
+          "club": "Nottingham Forest",
+          "appearances": 143,
+          "goals": 32
+        }
+      ],
+      "answer": {
+        "fullName": "Morgan Gibbs-White",
+        "lastName": "Gibbs-White",
+        "aliases": [
+          "Morgan",
+          "Gibbs-White"
+        ]
+      }
+    },
+    "career2": {
+      "id": "career_aly_cissokho",
+      "category": "CHAMPIONS_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 177,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aly_Cissokho",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "2007–2008",
+          "club": "Gueugnon",
+          "appearances": 22,
+          "goals": 0
+        },
+        {
+          "years": "2008–2009",
+          "club": "Vitória Setúbal",
+          "appearances": 13,
+          "goals": 0
+        },
+        {
+          "years": "2009",
+          "club": "Porto",
+          "appearances": 15,
+          "goals": 0
+        },
+        {
+          "years": "2009–2012",
+          "club": "Lyon",
+          "appearances": 93,
+          "goals": 1
+        },
+        {
+          "years": "2012–2014",
+          "club": "Valencia",
+          "appearances": 25,
+          "goals": 2
+        },
+        {
+          "years": "2013–2014",
+          "club": "Liverpool",
+          "appearances": 15,
+          "goals": 0,
+          "loan": true
+        },
+        {
+          "years": "2014–2017",
+          "club": "Aston Villa",
+          "appearances": 55,
+          "goals": 0
+        },
+        {
+          "years": "2015",
+          "club": "Porto",
+          "appearances": 2,
+          "goals": 0,
+          "loan": true
+        },
+        {
+          "years": "2017",
+          "club": "Olympiacos",
+          "appearances": 3,
+          "goals": 0,
+          "loan": true
+        },
+        {
+          "years": "2017–2018",
+          "club": "Yeni Malatyaspor",
+          "appearances": 30,
+          "goals": 0
+        },
+        {
+          "years": "2018–2020",
+          "club": "Antalyaspor",
+          "appearances": 22,
+          "goals": 0
+        },
+        {
+          "years": "2021–2024",
+          "club": "Lamphun Warriors",
+          "appearances": 80,
+          "goals": 5
+        },
+        {
+          "years": "2024–2025",
+          "club": "Muangthong United",
+          "appearances": 21,
+          "goals": 1
+        },
+        {
+          "years": "2025–",
+          "club": "Lamphun Warriors",
+          "appearances": 17,
+          "goals": 0
+        }
+      ],
+      "answer": {
+        "fullName": "Aly Cissokho",
+        "lastName": "Cissokho",
+        "aliases": [
+          "Aly",
+          "Cissokho"
+        ]
+      }
+    },
+    "match": {
+      "id": "match_premier_league_2025-01-01_brentford_arsenal",
+      "category": "PREMIER_LEAGUE",
+      "format": "MATCH",
+      "prompt": "Who scored in this match?",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-10T04:04:44.112Z"
+      },
+      "match": {
+        "homeTeam": "Brentford",
+        "awayTeam": "Arsenal",
+        "homeScore": 1,
+        "awayScore": 3,
+        "date": "2025-01-01",
+        "dateLabel": "1 January 2025"
+      },
+      "answers": [
+        {
+          "fullName": "Bryan Mbeumo",
+          "lastName": "Mbeumo",
+          "goals": 1,
+          "team": "Brentford"
+        },
+        {
+          "fullName": "Gabriel Jesus",
+          "lastName": "de Jesus",
+          "goals": 1,
+          "team": "Arsenal"
+        },
+        {
+          "fullName": "Mikel Merino",
+          "lastName": "Merino",
+          "goals": 1,
+          "team": "Arsenal"
+        },
+        {
+          "fullName": "Gabriel Martinelli",
+          "lastName": "Teodoro Martinelli Silva",
+          "goals": 1,
+          "team": "Arsenal"
+        }
+      ]
+    },
+    "squad": {
+      "id": "squad_premier_league_2022-09-17_tottenham_hotspur_leicester_city_home",
+      "category": "PREMIER_LEAGUE",
+      "format": "SQUAD",
+      "prompt": "Name the starting XI.",
+      "maxWrong": 6,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-20T02:59:25.884Z"
+      },
+      "squad": {
+        "team": "Tottenham Hotspur",
+        "opponent": "Leicester City",
+        "home": true,
+        "teamScore": 6,
+        "opponentScore": 2,
+        "date": "2022-09-17",
+        "dateLabel": "17 September 2022",
+        "formation": "3-4-2-1"
+      },
+      "answers": [
+        {
+          "fullName": "Hugo Lloris",
+          "lastName": "Lloris",
+          "shirtNumber": 1,
+          "position": "G"
+        },
+        {
+          "fullName": "Davinson Sánchez",
+          "lastName": "Sánchez",
+          "shirtNumber": 6,
+          "position": "D"
+        },
+        {
+          "fullName": "Eric Dier",
+          "lastName": "Dier",
+          "shirtNumber": 15,
+          "position": "D"
+        },
+        {
+          "fullName": "Clément Lenglet",
+          "lastName": "Lenglet",
+          "shirtNumber": 34,
+          "position": "D"
+        },
+        {
+          "fullName": "Ivan Perisic",
+          "lastName": "Perisic",
+          "shirtNumber": 14,
+          "position": "M"
+        },
+        {
+          "fullName": "Pierre-Emile Højbjerg",
+          "lastName": "Højbjerg",
+          "shirtNumber": 5,
+          "position": "M"
+        },
+        {
+          "fullName": "Rodrigo Bentancur",
+          "lastName": "Bentancur",
+          "shirtNumber": 30,
+          "position": "M"
+        },
+        {
+          "fullName": "Ryan Sessegnon",
+          "lastName": "Sessegnon",
+          "shirtNumber": 19,
+          "position": "M"
+        },
+        {
+          "fullName": "Dejan Kulusevski",
+          "lastName": "Kulusevski",
+          "shirtNumber": 21,
+          "position": "F"
+        },
+        {
+          "fullName": "Richarlison",
+          "lastName": "de Andrade",
+          "shirtNumber": 9,
+          "position": "F"
+        },
+        {
+          "fullName": "Harry Kane",
+          "lastName": "Kane",
+          "shirtNumber": 10,
+          "position": "F"
+        }
+      ],
+      "lines": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10
+        ]
+      ]
+    }
   }
 }
