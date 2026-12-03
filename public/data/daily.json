@@ -37988,5 +37988,657 @@
         ]
       ]
     }
+  },
+  "2026-12-02": {
+    "list": {
+      "id": "list_premier_league_goals_country_portugal_10",
+      "category": "PREMIER_LEAGUE",
+      "format": "LIST",
+      "prompt": "Name the top 5 Portuguese goalscorers in Premier League history.",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/stats",
+        "retrievedAt": "2026-09-03T00:22:40.951Z"
+      },
+      "answers": [
+        {
+          "fullName": "Cristiano Ronaldo",
+          "lastName": "Ronaldo",
+          "value": 103,
+          "rank": 1
+        },
+        {
+          "fullName": "Bruno Fernandes",
+          "lastName": "Fernandes",
+          "value": 74,
+          "rank": 2
+        },
+        {
+          "fullName": "Diogo Jota",
+          "lastName": "Jota",
+          "value": 63,
+          "rank": 3
+        },
+        {
+          "fullName": "Bernardo Silva",
+          "lastName": "Silva",
+          "value": 45,
+          "rank": 4
+        },
+        {
+          "fullName": "Luís Boa Morte",
+          "lastName": "Morte",
+          "value": 29,
+          "rank": 5
+        }
+      ]
+    },
+    "career": {
+      "id": "career_anthony_martial",
+      "category": "PREMIER_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 88,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Anthony_Martial",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "2012–2013",
+          "club": "Lyon B",
+          "appearances": 11,
+          "goals": 5
+        },
+        {
+          "years": "2013",
+          "club": "Lyon",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "years": "2013",
+          "club": "Monaco B",
+          "appearances": 4,
+          "goals": 3
+        },
+        {
+          "years": "2013–2015",
+          "club": "Monaco",
+          "appearances": 49,
+          "goals": 11
+        },
+        {
+          "years": "2015–2024",
+          "club": "Manchester United",
+          "appearances": 209,
+          "goals": 63
+        },
+        {
+          "years": "2022",
+          "club": "Sevilla",
+          "appearances": 9,
+          "goals": 0,
+          "loan": true
+        },
+        {
+          "years": "2024–2025",
+          "club": "AEK Athens",
+          "appearances": 16,
+          "goals": 7
+        },
+        {
+          "years": "2025–2026",
+          "club": "Monterrey",
+          "appearances": 17,
+          "goals": 1
+        }
+      ],
+      "answer": {
+        "fullName": "Anthony Martial",
+        "lastName": "Martial",
+        "aliases": [
+          "Anthony",
+          "Martial"
+        ]
+      }
+    },
+    "career2": {
+      "id": "career_edmond_tapsoba",
+      "category": "CHAMPIONS_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 177,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Edmond_Tapsoba",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "2014–2015",
+          "club": "Salitas"
+        },
+        {
+          "years": "2015–2017",
+          "club": "US Ouagadougou"
+        },
+        {
+          "years": "2017–2018",
+          "club": "Leixões",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "years": "2018–2020",
+          "club": "Vitória de Guimarães B",
+          "appearances": 30,
+          "goals": 7
+        },
+        {
+          "years": "2019–2020",
+          "club": "Vitória de Guimarães",
+          "appearances": 16,
+          "goals": 4
+        },
+        {
+          "years": "2020–",
+          "club": "Bayer Leverkusen",
+          "appearances": 186,
+          "goals": 8
+        }
+      ],
+      "answer": {
+        "fullName": "Edmond Tapsoba",
+        "lastName": "Tapsoba",
+        "aliases": [
+          "Edmond",
+          "Tapsoba"
+        ]
+      }
+    },
+    "match": {
+      "id": "match_premier_league_2022-05-22_liverpool_wolverhampton_wanderers",
+      "category": "PREMIER_LEAGUE",
+      "format": "MATCH",
+      "prompt": "Who scored in this match?",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-10T04:04:44.112Z"
+      },
+      "match": {
+        "homeTeam": "Liverpool",
+        "awayTeam": "Wolverhampton Wanderers",
+        "homeScore": 3,
+        "awayScore": 1,
+        "date": "2022-05-22",
+        "dateLabel": "22 May 2022"
+      },
+      "answers": [
+        {
+          "fullName": "Pedro Neto",
+          "lastName": "Lomba Neto",
+          "goals": 1,
+          "team": "Wolverhampton Wanderers"
+        },
+        {
+          "fullName": "Sadio Mané",
+          "lastName": "Mané",
+          "goals": 1,
+          "team": "Liverpool"
+        },
+        {
+          "fullName": "Mohamed Salah",
+          "lastName": "Salah Hamed Mahrous Ghaly",
+          "goals": 1,
+          "team": "Liverpool"
+        },
+        {
+          "fullName": "Andy Robertson",
+          "lastName": "Robertson",
+          "goals": 1,
+          "team": "Liverpool"
+        }
+      ]
+    },
+    "squad": {
+      "id": "squad_premier_league_2024-02-11_west_ham_united_arsenal_away",
+      "category": "PREMIER_LEAGUE",
+      "format": "SQUAD",
+      "prompt": "Name the starting XI.",
+      "maxWrong": 6,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-20T02:59:25.884Z"
+      },
+      "squad": {
+        "team": "Arsenal",
+        "opponent": "West Ham United",
+        "home": false,
+        "teamScore": 6,
+        "opponentScore": 0,
+        "date": "2024-02-11",
+        "dateLabel": "11 February 2024",
+        "formation": "4-3-3"
+      },
+      "answers": [
+        {
+          "fullName": "David Raya",
+          "lastName": "Raya",
+          "shirtNumber": 22,
+          "position": "G"
+        },
+        {
+          "fullName": "Ben White",
+          "lastName": "White",
+          "shirtNumber": 4,
+          "position": "D"
+        },
+        {
+          "fullName": "William Saliba",
+          "lastName": "Saliba",
+          "shirtNumber": 2,
+          "position": "D"
+        },
+        {
+          "fullName": "Gabriel Magalhães",
+          "lastName": "dos Santos Magalhães",
+          "shirtNumber": 6,
+          "position": "D"
+        },
+        {
+          "fullName": "Jakub Kiwior",
+          "lastName": "Kiwior",
+          "shirtNumber": 15,
+          "position": "D"
+        },
+        {
+          "fullName": "Martin Ødegaard",
+          "lastName": "Ødegaard",
+          "shirtNumber": 8,
+          "position": "M"
+        },
+        {
+          "fullName": "Declan Rice",
+          "lastName": "Rice",
+          "shirtNumber": 41,
+          "position": "M"
+        },
+        {
+          "fullName": "Kai Havertz",
+          "lastName": "Havertz",
+          "shirtNumber": 29,
+          "position": "M"
+        },
+        {
+          "fullName": "Bukayo Saka",
+          "lastName": "Saka",
+          "shirtNumber": 7,
+          "position": "F"
+        },
+        {
+          "fullName": "Leandro Trossard",
+          "lastName": "Trossard",
+          "shirtNumber": 19,
+          "position": "F"
+        },
+        {
+          "fullName": "Gabriel Martinelli",
+          "lastName": "Teodoro Martinelli Silva",
+          "shirtNumber": 11,
+          "position": "F"
+        }
+      ],
+      "lines": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6,
+          7
+        ],
+        [
+          8,
+          9,
+          10
+        ]
+      ]
+    }
+  },
+  "2026-12-03": {
+    "list": {
+      "id": "list_premier_league_stat_interceptions_2023_24_10",
+      "category": "PREMIER_LEAGUE",
+      "format": "LIST",
+      "prompt": "Name the top 5 players with the most interceptions in the Premier League in the 2023/24 season.",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/stats",
+        "retrievedAt": "2026-09-03T03:48:51.222Z"
+      },
+      "answers": [
+        {
+          "fullName": "Antonee Robinson",
+          "lastName": "Robinson",
+          "value": 80,
+          "rank": 1
+        },
+        {
+          "fullName": "Lewis Cook",
+          "lastName": "Cook",
+          "value": 65,
+          "rank": 2
+        },
+        {
+          "fullName": "Teden Mengi",
+          "lastName": "Mengi",
+          "value": 57,
+          "rank": 3
+        },
+        {
+          "fullName": "James Tarkowski",
+          "lastName": "Tarkowski",
+          "value": 56,
+          "rank": 4
+        },
+        {
+          "fullName": "Christian Nørgaard",
+          "lastName": "Nørgaard",
+          "value": 54,
+          "rank": 5
+        }
+      ]
+    },
+    "career": {
+      "id": "career_gareth_barry",
+      "category": "PREMIER_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 2,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gareth_Barry",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "1998–2009",
+          "club": "Aston Villa",
+          "appearances": 365,
+          "goals": 41
+        },
+        {
+          "years": "2009–2014",
+          "club": "Manchester City",
+          "appearances": 132,
+          "goals": 6
+        },
+        {
+          "years": "2013–2014",
+          "club": "Everton",
+          "appearances": 32,
+          "goals": 3,
+          "loan": true
+        },
+        {
+          "years": "2014–2017",
+          "club": "Everton",
+          "appearances": 99,
+          "goals": 2
+        },
+        {
+          "years": "2017–2020",
+          "club": "West Bromwich Albion",
+          "appearances": 52,
+          "goals": 2
+        },
+        {
+          "years": "2024–2025",
+          "club": "Hurstpierpoint",
+          "appearances": 2,
+          "goals": 1
+        }
+      ],
+      "answer": {
+        "fullName": "Gareth Barry",
+        "lastName": "Barry",
+        "aliases": [
+          "Gareth",
+          "Barry"
+        ]
+      }
+    },
+    "career2": {
+      "id": "career_thiago_alc_ntara",
+      "category": "CHAMPIONS_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 43,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thiago_Alcântara",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "2008–2011",
+          "club": "Barcelona B",
+          "appearances": 54,
+          "goals": 2
+        },
+        {
+          "years": "2009–2013",
+          "club": "Barcelona",
+          "appearances": 68,
+          "goals": 7
+        },
+        {
+          "years": "2013–2020",
+          "club": "Bayern Munich",
+          "appearances": 150,
+          "goals": 17
+        },
+        {
+          "years": "2020–2024",
+          "club": "Liverpool",
+          "appearances": 68,
+          "goals": 2
+        }
+      ],
+      "answer": {
+        "fullName": "Thiago Alcântara",
+        "lastName": "Alcântara",
+        "aliases": [
+          "Thiago",
+          "Alcântara"
+        ]
+      }
+    },
+    "match": {
+      "id": "match_premier_league_2022-02-19_manchester_city_tottenham_hotspur",
+      "category": "PREMIER_LEAGUE",
+      "format": "MATCH",
+      "prompt": "Who scored in this match?",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-10T04:04:44.112Z"
+      },
+      "match": {
+        "homeTeam": "Manchester City",
+        "awayTeam": "Tottenham Hotspur",
+        "homeScore": 2,
+        "awayScore": 3,
+        "date": "2022-02-19",
+        "dateLabel": "19 February 2022"
+      },
+      "answers": [
+        {
+          "fullName": "Dejan Kulusevski",
+          "lastName": "Kulusevski",
+          "goals": 1,
+          "team": "Tottenham Hotspur"
+        },
+        {
+          "fullName": "Ilkay Gündogan",
+          "lastName": "Gündogan",
+          "goals": 1,
+          "team": "Manchester City"
+        },
+        {
+          "fullName": "Harry Kane",
+          "lastName": "Kane",
+          "goals": 2,
+          "team": "Tottenham Hotspur"
+        },
+        {
+          "fullName": "Riyad Mahrez",
+          "lastName": "Mahrez",
+          "goals": 1,
+          "team": "Manchester City"
+        }
+      ]
+    },
+    "squad": {
+      "id": "squad_premier_league_2025-04-13_liverpool_west_ham_united_home",
+      "category": "PREMIER_LEAGUE",
+      "format": "SQUAD",
+      "prompt": "Name the starting XI.",
+      "maxWrong": 6,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-20T02:59:25.884Z"
+      },
+      "squad": {
+        "team": "Liverpool",
+        "opponent": "West Ham United",
+        "home": true,
+        "teamScore": 2,
+        "opponentScore": 1,
+        "date": "2025-04-13",
+        "dateLabel": "13 April 2025",
+        "formation": "4-2-3-1"
+      },
+      "answers": [
+        {
+          "fullName": "Alisson Becker",
+          "lastName": "Becker",
+          "shirtNumber": 1,
+          "position": "G"
+        },
+        {
+          "fullName": "Conor Bradley",
+          "lastName": "Bradley",
+          "shirtNumber": 84,
+          "position": "D"
+        },
+        {
+          "fullName": "Ibrahima Konaté",
+          "lastName": "Konaté",
+          "shirtNumber": 5,
+          "position": "D"
+        },
+        {
+          "fullName": "Virgil van Dijk",
+          "lastName": "van Dijk",
+          "shirtNumber": 4,
+          "position": "D"
+        },
+        {
+          "fullName": "Kostas Tsimikas",
+          "lastName": "Tsimikas",
+          "shirtNumber": 21,
+          "position": "D"
+        },
+        {
+          "fullName": "Ryan Gravenberch",
+          "lastName": "Gravenberch",
+          "shirtNumber": 38,
+          "position": "M"
+        },
+        {
+          "fullName": "Alexis Mac Allister",
+          "lastName": "Mac Allister",
+          "shirtNumber": 10,
+          "position": "M"
+        },
+        {
+          "fullName": "Mohamed Salah",
+          "lastName": "Salah Hamed Mahrous Ghaly",
+          "shirtNumber": 11,
+          "position": "M"
+        },
+        {
+          "fullName": "Curtis Jones",
+          "lastName": "Jones",
+          "shirtNumber": 17,
+          "position": "M"
+        },
+        {
+          "fullName": "Luis Díaz",
+          "lastName": "Díaz",
+          "shirtNumber": 7,
+          "position": "M"
+        },
+        {
+          "fullName": "Diogo Jota",
+          "lastName": "Teixeira da Silva",
+          "shirtNumber": 20,
+          "position": "F"
+        }
+      ],
+      "lines": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8,
+          9
+        ],
+        [
+          10
+        ]
+      ]
+    }
   }
 }
