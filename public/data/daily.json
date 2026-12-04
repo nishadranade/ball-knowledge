@@ -38640,5 +38640,293 @@
         ]
       ]
     }
+  },
+  "2026-12-04": {
+    "list": {
+      "id": "list_premier_league_stat_tackles_2016_17_10",
+      "category": "PREMIER_LEAGUE",
+      "format": "LIST",
+      "prompt": "Name the top 5 players with the most tackles in the Premier League in the 2016/17 season.",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/stats",
+        "retrievedAt": "2026-09-03T03:48:51.222Z"
+      },
+      "answers": [
+        {
+          "fullName": "Idrissa Gueye",
+          "lastName": "Gueye",
+          "value": 100,
+          "rank": 1
+        },
+        {
+          "fullName": "Oriol Romeu",
+          "lastName": "Romeu",
+          "value": 87,
+          "rank": 2
+        },
+        {
+          "fullName": "N'Golo Kanté",
+          "lastName": "Kanté",
+          "value": 82,
+          "rank": 3
+        },
+        {
+          "fullName": "Erik Pieters",
+          "lastName": "Pieters",
+          "value": 81,
+          "rank": 4
+        },
+        {
+          "fullName": "Christian Fuchs",
+          "lastName": "Fuchs",
+          "value": 79,
+          "rank": 5
+        }
+      ]
+    },
+    "career": {
+      "id": "career_jules_kound_",
+      "category": "CHAMPIONS_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 183,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jules_Koundé",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "2016–2017",
+          "club": "Bordeaux II",
+          "appearances": 29,
+          "goals": 1
+        },
+        {
+          "years": "2017–2019",
+          "club": "Bordeaux",
+          "appearances": 55,
+          "goals": 2
+        },
+        {
+          "years": "2019–2022",
+          "club": "Sevilla",
+          "appearances": 95,
+          "goals": 5
+        },
+        {
+          "years": "2022–",
+          "club": "Barcelona",
+          "appearances": 126,
+          "goals": 5
+        }
+      ],
+      "answer": {
+        "fullName": "Jules Koundé",
+        "lastName": "Koundé",
+        "aliases": [
+          "Jules",
+          "Koundé"
+        ]
+      }
+    },
+    "career2": {
+      "id": "career_mason_mount",
+      "category": "PREMIER_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 183,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mason_Mount",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "2017–2023",
+          "club": "Chelsea",
+          "appearances": 129,
+          "goals": 27
+        },
+        {
+          "years": "2017–2018",
+          "club": "Vitesse Arnhem",
+          "appearances": 29,
+          "goals": 9,
+          "loan": true
+        },
+        {
+          "years": "2018–2019",
+          "club": "Derby County",
+          "appearances": 35,
+          "goals": 8,
+          "loan": true
+        },
+        {
+          "years": "2023–",
+          "club": "Manchester United",
+          "appearances": 54,
+          "goals": 5
+        }
+      ],
+      "answer": {
+        "fullName": "Mason Mount",
+        "lastName": "Mount",
+        "aliases": [
+          "Mason",
+          "Mount"
+        ]
+      }
+    },
+    "match": {
+      "id": "match_premier_league_2021-10-24_west_ham_united_tottenham_hotspur",
+      "category": "PREMIER_LEAGUE",
+      "format": "MATCH",
+      "prompt": "Who scored in this match?",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-10T04:04:44.112Z"
+      },
+      "match": {
+        "homeTeam": "West Ham United",
+        "awayTeam": "Tottenham Hotspur",
+        "homeScore": 1,
+        "awayScore": 0,
+        "date": "2021-10-24",
+        "dateLabel": "24 October 2021"
+      },
+      "answers": [
+        {
+          "fullName": "Michail Antonio",
+          "lastName": "Antonio",
+          "goals": 1,
+          "team": "West Ham United"
+        }
+      ]
+    },
+    "squad": {
+      "id": "squad_premier_league_2021-11-28_chelsea_manchester_united_home",
+      "category": "PREMIER_LEAGUE",
+      "format": "SQUAD",
+      "prompt": "Name the starting XI.",
+      "maxWrong": 6,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-20T02:59:25.884Z"
+      },
+      "squad": {
+        "team": "Chelsea",
+        "opponent": "Manchester United",
+        "home": true,
+        "teamScore": 1,
+        "opponentScore": 1,
+        "date": "2021-11-28",
+        "dateLabel": "28 November 2021",
+        "formation": "3-4-2-1"
+      },
+      "answers": [
+        {
+          "fullName": "Édouard Mendy",
+          "lastName": "Mendy",
+          "shirtNumber": 16,
+          "position": "G"
+        },
+        {
+          "fullName": "Trevoh Chalobah",
+          "lastName": "Chalobah",
+          "shirtNumber": 14,
+          "position": "D"
+        },
+        {
+          "fullName": "Thiago Silva",
+          "lastName": "Emiliano da Silva",
+          "shirtNumber": 6,
+          "position": "D"
+        },
+        {
+          "fullName": "Antonio Rüdiger",
+          "lastName": "Rüdiger",
+          "shirtNumber": 2,
+          "position": "D"
+        },
+        {
+          "fullName": "Reece James",
+          "lastName": "James",
+          "shirtNumber": 24,
+          "position": "M"
+        },
+        {
+          "fullName": "Ruben Loftus-Cheek",
+          "lastName": "Loftus-Cheek",
+          "shirtNumber": 12,
+          "position": "M"
+        },
+        {
+          "fullName": "Jorginho",
+          "lastName": "Frello Filho",
+          "shirtNumber": 5,
+          "position": "M"
+        },
+        {
+          "fullName": "Marcos Alonso",
+          "lastName": "Alonso",
+          "shirtNumber": 3,
+          "position": "M"
+        },
+        {
+          "fullName": "Hakim Ziyech",
+          "lastName": "Ziyech",
+          "shirtNumber": 22,
+          "position": "F"
+        },
+        {
+          "fullName": "Callum Hudson-Odoi",
+          "lastName": "Hudson-Odoi",
+          "shirtNumber": 20,
+          "position": "F"
+        },
+        {
+          "fullName": "Timo Werner",
+          "lastName": "Werner",
+          "shirtNumber": 11,
+          "position": "F"
+        }
+      ],
+      "lines": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10
+        ]
+      ]
+    }
   }
 }
