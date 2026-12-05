@@ -38928,5 +38928,341 @@
         ]
       ]
     }
+  },
+  "2026-12-05": {
+    "list": {
+      "id": "list_premier_league_club_promoted_2025_26",
+      "category": "PREMIER_LEAGUE",
+      "format": "LIST",
+      "prompt": "Name the clubs promoted to the Premier League for the 2025/26 season.",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/tables",
+        "retrievedAt": "2026-09-03T02:14:55.778Z"
+      },
+      "answers": [
+        {
+          "fullName": "Sunderland",
+          "lastName": "Sunderland",
+          "noAutoTokens": true,
+          "value": 54
+        },
+        {
+          "fullName": "Leeds United",
+          "lastName": "Leeds",
+          "noAutoTokens": true,
+          "value": 47
+        },
+        {
+          "fullName": "Burnley",
+          "lastName": "Burnley",
+          "noAutoTokens": true,
+          "value": 22
+        }
+      ]
+    },
+    "career": {
+      "id": "career_craig_dawson",
+      "category": "PREMIER_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 159,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Craig_Dawson",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "2007–2009",
+          "club": "Radcliffe Borough"
+        },
+        {
+          "years": "2007–2008",
+          "club": "Flixton",
+          "loan": true
+        },
+        {
+          "years": "2009–2010",
+          "club": "Rochdale",
+          "appearances": 46,
+          "goals": 10
+        },
+        {
+          "years": "2009",
+          "club": "Radcliffe Borough",
+          "loan": true
+        },
+        {
+          "years": "2010–2019",
+          "club": "West Bromwich Albion",
+          "appearances": 194,
+          "goals": 14
+        },
+        {
+          "years": "2010–2011",
+          "club": "Rochdale",
+          "appearances": 41,
+          "goals": 9,
+          "loan": true
+        },
+        {
+          "years": "2013",
+          "club": "Bolton Wanderers",
+          "appearances": 16,
+          "goals": 4,
+          "loan": true
+        },
+        {
+          "years": "2019–2021",
+          "club": "Watford",
+          "appearances": 29,
+          "goals": 2
+        },
+        {
+          "years": "2020–2021",
+          "club": "West Ham United",
+          "appearances": 22,
+          "goals": 3,
+          "loan": true
+        },
+        {
+          "years": "2021–2023",
+          "club": "West Ham United",
+          "appearances": 42,
+          "goals": 2
+        },
+        {
+          "years": "2023–2025",
+          "club": "Wolverhampton Wanderers",
+          "appearances": 57,
+          "goals": 2
+        }
+      ],
+      "answer": {
+        "fullName": "Craig Dawson",
+        "lastName": "Dawson",
+        "aliases": [
+          "Craig",
+          "Dawson"
+        ]
+      }
+    },
+    "career2": {
+      "id": "career_emre_can",
+      "category": "CHAMPIONS_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 67,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emre_Can",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "2011–2013",
+          "club": "Bayern Munich II",
+          "appearances": 31,
+          "goals": 3
+        },
+        {
+          "years": "2012–2013",
+          "club": "Bayern Munich",
+          "appearances": 4,
+          "goals": 1
+        },
+        {
+          "years": "2013–2014",
+          "club": "Bayer Leverkusen",
+          "appearances": 29,
+          "goals": 3
+        },
+        {
+          "years": "2014–2018",
+          "club": "Liverpool",
+          "appearances": 115,
+          "goals": 10
+        },
+        {
+          "years": "2018–2020",
+          "club": "Juventus",
+          "appearances": 37,
+          "goals": 4
+        },
+        {
+          "years": "2020",
+          "club": "Borussia Dortmund",
+          "appearances": 12,
+          "goals": 2,
+          "loan": true
+        },
+        {
+          "years": "2020–",
+          "club": "Borussia Dortmund",
+          "appearances": 144,
+          "goals": 16
+        }
+      ],
+      "answer": {
+        "fullName": "Emre Can",
+        "lastName": "Can",
+        "aliases": [
+          "Emre",
+          "Can"
+        ]
+      }
+    },
+    "match": {
+      "id": "match_champions_league_2022-04-27_liverpool_villarreal",
+      "category": "CHAMPIONS_LEAGUE",
+      "format": "MATCH",
+      "prompt": "Who scored in this match?",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-10T04:04:44.112Z"
+      },
+      "match": {
+        "homeTeam": "Liverpool",
+        "awayTeam": "Villarreal",
+        "homeScore": 2,
+        "awayScore": 0,
+        "date": "2022-04-27",
+        "dateLabel": "27 April 2022",
+        "round": "Semi-Finals, first leg"
+      },
+      "answers": [
+        {
+          "fullName": "Sadio Mané",
+          "lastName": "Mané",
+          "goals": 1,
+          "team": "Liverpool"
+        }
+      ],
+      "ownGoals": 1
+    },
+    "squad": {
+      "id": "squad_premier_league_2025-12-27_liverpool_wolverhampton_wanderers_home",
+      "category": "PREMIER_LEAGUE",
+      "format": "SQUAD",
+      "prompt": "Name the starting XI.",
+      "maxWrong": 6,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-20T02:59:25.884Z"
+      },
+      "squad": {
+        "team": "Liverpool",
+        "opponent": "Wolverhampton Wanderers",
+        "home": true,
+        "teamScore": 2,
+        "opponentScore": 1,
+        "date": "2025-12-27",
+        "dateLabel": "27 December 2025",
+        "formation": "4-2-3-1"
+      },
+      "answers": [
+        {
+          "fullName": "Alisson Becker",
+          "lastName": "Becker",
+          "shirtNumber": 1,
+          "position": "G"
+        },
+        {
+          "fullName": "Jeremie Frimpong",
+          "lastName": "Frimpong",
+          "shirtNumber": 30,
+          "position": "D"
+        },
+        {
+          "fullName": "Ibrahima Konaté",
+          "lastName": "Konaté",
+          "shirtNumber": 5,
+          "position": "D"
+        },
+        {
+          "fullName": "Virgil van Dijk",
+          "lastName": "van Dijk",
+          "shirtNumber": 4,
+          "position": "D"
+        },
+        {
+          "fullName": "Milos Kerkez",
+          "lastName": "Kerkez",
+          "shirtNumber": 6,
+          "position": "D"
+        },
+        {
+          "fullName": "Ryan Gravenberch",
+          "lastName": "Gravenberch",
+          "shirtNumber": 38,
+          "position": "M"
+        },
+        {
+          "fullName": "Curtis Jones",
+          "lastName": "Jones",
+          "shirtNumber": 17,
+          "position": "M"
+        },
+        {
+          "fullName": "Federico Chiesa",
+          "lastName": "Chiesa",
+          "shirtNumber": 14,
+          "position": "M"
+        },
+        {
+          "fullName": "Alexis Mac Allister",
+          "lastName": "Mac Allister",
+          "shirtNumber": 10,
+          "position": "M"
+        },
+        {
+          "fullName": "Florian Wirtz",
+          "lastName": "Wirtz",
+          "shirtNumber": 7,
+          "position": "M"
+        },
+        {
+          "fullName": "Hugo Ekitiké",
+          "lastName": "Ekitiké",
+          "shirtNumber": 22,
+          "position": "F"
+        }
+      ],
+      "lines": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8,
+          9
+        ],
+        [
+          10
+        ]
+      ]
+    }
   }
 }
