@@ -40178,5 +40178,372 @@
         ]
       ]
     }
+  },
+  "2026-12-09": {
+    "list": {
+      "id": "list_champions_league_assists_country_portugal_10",
+      "category": "CHAMPIONS_LEAGUE",
+      "format": "LIST",
+      "prompt": "Name the top 5 Portuguese assist providers in the Champions League since 2004/05.",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/stats",
+        "retrievedAt": "2026-09-03T00:22:40.951Z"
+      },
+      "answers": [
+        {
+          "fullName": "Cristiano Ronaldo",
+          "lastName": "Ronaldo",
+          "value": 32,
+          "rank": 1
+        },
+        {
+          "fullName": "Bernardo Silva",
+          "lastName": "Silva",
+          "value": 12,
+          "rank": 2
+        },
+        {
+          "fullName": "João Cancelo",
+          "lastName": "Cancelo",
+          "value": 11,
+          "rank": 3
+        },
+        {
+          "fullName": "Bruno Fernandes",
+          "lastName": "Fernandes",
+          "value": 10,
+          "rank": 4
+        },
+        {
+          "fullName": "João Moutinho",
+          "lastName": "Moutinho",
+          "value": 7,
+          "rank": 5
+        },
+        {
+          "fullName": "Luís Figo",
+          "lastName": "Figo",
+          "value": 7,
+          "rank": 6
+        },
+        {
+          "fullName": "João Mário",
+          "lastName": "Mário",
+          "value": 7,
+          "rank": 7
+        }
+      ]
+    },
+    "career": {
+      "id": "career_christian_fuchs",
+      "category": "CHAMPIONS_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 177,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Christian_Fuchs",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "2002–2003",
+          "club": "Wiener Neustadt",
+          "appearances": 12,
+          "goals": 0
+        },
+        {
+          "years": "2003–2008",
+          "club": "SV Mattersburg",
+          "appearances": 141,
+          "goals": 11
+        },
+        {
+          "years": "2008–2011",
+          "club": "VfL Bochum",
+          "appearances": 53,
+          "goals": 6
+        },
+        {
+          "years": "2010–2011",
+          "club": "Mainz 05",
+          "appearances": 31,
+          "goals": 0,
+          "loan": true
+        },
+        {
+          "years": "2011–2015",
+          "club": "Schalke 04",
+          "appearances": 99,
+          "goals": 4
+        },
+        {
+          "years": "2015–2021",
+          "club": "Leicester City",
+          "appearances": 116,
+          "goals": 2
+        },
+        {
+          "years": "2021–2022",
+          "club": "Charlotte FC",
+          "appearances": 26,
+          "goals": 3
+        },
+        {
+          "years": "2021",
+          "club": "Charlotte Independence",
+          "appearances": 15,
+          "goals": 1,
+          "loan": true
+        },
+        {
+          "years": "2023",
+          "club": "FSA Pro",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "answer": {
+        "fullName": "Christian Fuchs",
+        "lastName": "Fuchs",
+        "aliases": [
+          "Christian",
+          "Fuchs"
+        ]
+      }
+    },
+    "career2": {
+      "id": "career_javier_mascherano",
+      "category": "CHAMPIONS_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 20,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Javier_Mascherano",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "2003–2005",
+          "club": "River Plate",
+          "appearances": 46,
+          "goals": 0
+        },
+        {
+          "years": "2005–2006",
+          "club": "Corinthians",
+          "appearances": 25,
+          "goals": 0
+        },
+        {
+          "years": "2006–2007",
+          "club": "West Ham United",
+          "appearances": 5,
+          "goals": 0
+        },
+        {
+          "years": "2007–2010",
+          "club": "Liverpool",
+          "appearances": 94,
+          "goals": 1
+        },
+        {
+          "years": "2010–2018",
+          "club": "Barcelona",
+          "appearances": 203,
+          "goals": 1
+        },
+        {
+          "years": "2018–2019",
+          "club": "Hebei China Fortune",
+          "appearances": 53,
+          "goals": 1
+        },
+        {
+          "years": "2019–2020",
+          "club": "Estudiantes",
+          "appearances": 10,
+          "goals": 0
+        }
+      ],
+      "answer": {
+        "fullName": "Javier Mascherano",
+        "lastName": "Mascherano",
+        "aliases": [
+          "Javier",
+          "Mascherano"
+        ]
+      }
+    },
+    "match": {
+      "id": "match_premier_league_2026-01-25_arsenal_manchester_united",
+      "category": "PREMIER_LEAGUE",
+      "format": "MATCH",
+      "prompt": "Who scored in this match?",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-10T04:04:44.112Z"
+      },
+      "match": {
+        "homeTeam": "Arsenal",
+        "awayTeam": "Manchester United",
+        "homeScore": 2,
+        "awayScore": 3,
+        "date": "2026-01-25",
+        "dateLabel": "25 January 2026"
+      },
+      "answers": [
+        {
+          "fullName": "Bryan Mbeumo",
+          "lastName": "Mbeumo",
+          "goals": 1,
+          "team": "Manchester United"
+        },
+        {
+          "fullName": "Patrick Dorgu",
+          "lastName": "Dorgu",
+          "goals": 1,
+          "team": "Manchester United"
+        },
+        {
+          "fullName": "Mikel Merino",
+          "lastName": "Merino",
+          "goals": 1,
+          "team": "Arsenal"
+        },
+        {
+          "fullName": "Matheus Cunha",
+          "lastName": "Santos Carneiro da Cunha",
+          "goals": 1,
+          "team": "Manchester United"
+        }
+      ],
+      "ownGoals": 1
+    },
+    "squad": {
+      "id": "squad_premier_league_2023-12-07_tottenham_hotspur_west_ham_united_home",
+      "category": "PREMIER_LEAGUE",
+      "format": "SQUAD",
+      "prompt": "Name the starting XI.",
+      "maxWrong": 6,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-20T02:59:25.884Z"
+      },
+      "squad": {
+        "team": "Tottenham Hotspur",
+        "opponent": "West Ham United",
+        "home": true,
+        "teamScore": 1,
+        "opponentScore": 2,
+        "date": "2023-12-07",
+        "dateLabel": "7 December 2023",
+        "formation": "4-2-3-1"
+      },
+      "answers": [
+        {
+          "fullName": "Guglielmo Vicario",
+          "lastName": "Vicario",
+          "shirtNumber": 13,
+          "position": "G"
+        },
+        {
+          "fullName": "Pedro Porro",
+          "lastName": "Porro",
+          "shirtNumber": 23,
+          "position": "D"
+        },
+        {
+          "fullName": "Cristian Romero",
+          "lastName": "Romero",
+          "shirtNumber": 17,
+          "position": "D"
+        },
+        {
+          "fullName": "Ben Davies",
+          "lastName": "Davies",
+          "shirtNumber": 33,
+          "position": "D"
+        },
+        {
+          "fullName": "Destiny Udogie",
+          "lastName": "Udogie",
+          "shirtNumber": 38,
+          "position": "D"
+        },
+        {
+          "fullName": "Yves Bissouma",
+          "lastName": "Bissouma",
+          "shirtNumber": 8,
+          "position": "M"
+        },
+        {
+          "fullName": "Pierre-Emile Højbjerg",
+          "lastName": "Højbjerg",
+          "shirtNumber": 5,
+          "position": "M"
+        },
+        {
+          "fullName": "Dejan Kulusevski",
+          "lastName": "Kulusevski",
+          "shirtNumber": 21,
+          "position": "M"
+        },
+        {
+          "fullName": "Giovani Lo Celso",
+          "lastName": "Lo Celso",
+          "shirtNumber": 18,
+          "position": "M"
+        },
+        {
+          "fullName": "Brennan Johnson",
+          "lastName": "Johnson",
+          "shirtNumber": 22,
+          "position": "M"
+        },
+        {
+          "fullName": "Son Heung-Min",
+          "lastName": "Son",
+          "shirtNumber": 7,
+          "position": "F"
+        }
+      ],
+      "lines": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8,
+          9
+        ],
+        [
+          10
+        ]
+      ]
+    }
   }
 }
