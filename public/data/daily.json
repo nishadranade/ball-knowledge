@@ -40545,5 +40545,343 @@
         ]
       ]
     }
+  },
+  "2026-12-10": {
+    "list": {
+      "id": "list_premier_league_goals_club_leicester_city_10",
+      "category": "PREMIER_LEAGUE",
+      "format": "LIST",
+      "prompt": "Name the top 5 goalscorers for Leicester City in the Premier League.",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/stats",
+        "retrievedAt": "2026-09-03T00:22:40.951Z"
+      },
+      "answers": [
+        {
+          "fullName": "Jamie Vardy",
+          "lastName": "Vardy",
+          "value": 145,
+          "rank": 1
+        },
+        {
+          "fullName": "James Maddison",
+          "lastName": "Maddison",
+          "value": 43,
+          "rank": 2
+        },
+        {
+          "fullName": "Riyad Mahrez",
+          "lastName": "Mahrez",
+          "value": 39,
+          "rank": 3
+        },
+        {
+          "fullName": "Harvey Barnes",
+          "lastName": "Barnes",
+          "value": 35,
+          "rank": 4
+        },
+        {
+          "fullName": "Emile Heskey",
+          "lastName": "Heskey",
+          "value": 33,
+          "rank": 5
+        },
+        {
+          "fullName": "Muzzy Izzet",
+          "lastName": "Izzet",
+          "value": 33,
+          "rank": 6
+        }
+      ]
+    },
+    "career": {
+      "id": "career_bobby_zamora",
+      "category": "PREMIER_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 130,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bobby_Zamora",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "1999–2000",
+          "club": "Bristol Rovers",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "years": "2000",
+          "club": "Bath City",
+          "appearances": 5,
+          "goals": 7,
+          "loan": true
+        },
+        {
+          "years": "2000",
+          "club": "Brighton & Hove Albion",
+          "appearances": 6,
+          "goals": 6,
+          "loan": true
+        },
+        {
+          "years": "2000–2003",
+          "club": "Brighton & Hove Albion",
+          "appearances": 119,
+          "goals": 70
+        },
+        {
+          "years": "2003–2004",
+          "club": "Tottenham Hotspur",
+          "appearances": 16,
+          "goals": 0
+        },
+        {
+          "years": "2004–2008",
+          "club": "West Ham United",
+          "appearances": 130,
+          "goals": 30
+        },
+        {
+          "years": "2008–2012",
+          "club": "Fulham",
+          "appearances": 91,
+          "goals": 20
+        },
+        {
+          "years": "2012–2015",
+          "club": "Queens Park Rangers",
+          "appearances": 83,
+          "goals": 12
+        },
+        {
+          "years": "2015–2016",
+          "club": "Brighton & Hove Albion",
+          "appearances": 26,
+          "goals": 7
+        }
+      ],
+      "answer": {
+        "fullName": "Bobby Zamora",
+        "lastName": "Zamora",
+        "aliases": [
+          "Bobby",
+          "Zamora"
+        ]
+      }
+    },
+    "career2": {
+      "id": "career_diogo_jota",
+      "category": "PREMIER_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 88,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Diogo_Jota",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "2014–2016",
+          "club": "Paços de Ferreira",
+          "appearances": 41,
+          "goals": 14
+        },
+        {
+          "years": "2016–2018",
+          "club": "Atlético Madrid",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "years": "2016–2017",
+          "club": "Porto",
+          "appearances": 27,
+          "goals": 8,
+          "loan": true
+        },
+        {
+          "years": "2017–2018",
+          "club": "Wolverhampton Wanderers",
+          "appearances": 44,
+          "goals": 17,
+          "loan": true
+        },
+        {
+          "years": "2018–2020",
+          "club": "Wolverhampton Wanderers",
+          "appearances": 67,
+          "goals": 16
+        },
+        {
+          "years": "2020–2025",
+          "club": "Liverpool",
+          "appearances": 123,
+          "goals": 47
+        }
+      ],
+      "answer": {
+        "fullName": "Diogo Jota",
+        "lastName": "Jota",
+        "aliases": [
+          "Diogo",
+          "Jota"
+        ]
+      }
+    },
+    "match": {
+      "id": "match_premier_league_2024-09-14_liverpool_nottingham_forest",
+      "category": "PREMIER_LEAGUE",
+      "format": "MATCH",
+      "prompt": "Who scored in this match?",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-10T04:04:44.112Z"
+      },
+      "match": {
+        "homeTeam": "Liverpool",
+        "awayTeam": "Nottingham Forest",
+        "homeScore": 0,
+        "awayScore": 1,
+        "date": "2024-09-14",
+        "dateLabel": "14 September 2024"
+      },
+      "answers": [
+        {
+          "fullName": "Callum Hudson-Odoi",
+          "lastName": "Hudson-Odoi",
+          "goals": 1,
+          "team": "Nottingham Forest"
+        }
+      ]
+    },
+    "squad": {
+      "id": "squad_premier_league_2021-10-22_arsenal_aston_villa_home",
+      "category": "PREMIER_LEAGUE",
+      "format": "SQUAD",
+      "prompt": "Name the starting XI.",
+      "maxWrong": 6,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-20T02:59:25.884Z"
+      },
+      "squad": {
+        "team": "Arsenal",
+        "opponent": "Aston Villa",
+        "home": true,
+        "teamScore": 3,
+        "opponentScore": 1,
+        "date": "2021-10-22",
+        "dateLabel": "22 October 2021",
+        "formation": "4-2-3-1"
+      },
+      "answers": [
+        {
+          "fullName": "Aaron Ramsdale",
+          "lastName": "Ramsdale",
+          "shirtNumber": 32,
+          "position": "G"
+        },
+        {
+          "fullName": "Takehiro Tomiyasu",
+          "lastName": "Tomiyasu",
+          "shirtNumber": 18,
+          "position": "D"
+        },
+        {
+          "fullName": "Ben White",
+          "lastName": "White",
+          "shirtNumber": 4,
+          "position": "D"
+        },
+        {
+          "fullName": "Gabriel Magalhães",
+          "lastName": "dos Santos Magalhães",
+          "shirtNumber": 6,
+          "position": "D"
+        },
+        {
+          "fullName": "Nuno Tavares",
+          "lastName": "Varela Tavares",
+          "shirtNumber": 20,
+          "position": "D"
+        },
+        {
+          "fullName": "Thomas Partey",
+          "lastName": "Partey",
+          "shirtNumber": 5,
+          "position": "M"
+        },
+        {
+          "fullName": "Albert Sambi Lokonga",
+          "lastName": "Sambi Lokonga",
+          "shirtNumber": 23,
+          "position": "M"
+        },
+        {
+          "fullName": "Bukayo Saka",
+          "lastName": "Saka",
+          "shirtNumber": 7,
+          "position": "M"
+        },
+        {
+          "fullName": "Alexandre Lacazette",
+          "lastName": "Lacazette",
+          "shirtNumber": 9,
+          "position": "M"
+        },
+        {
+          "fullName": "Emile Smith Rowe",
+          "lastName": "Smith Rowe",
+          "shirtNumber": 10,
+          "position": "M"
+        },
+        {
+          "fullName": "Pierre-Emerick Aubameyang",
+          "lastName": "Aubameyang",
+          "shirtNumber": 14,
+          "position": "F"
+        }
+      ],
+      "lines": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8,
+          9
+        ],
+        [
+          10
+        ]
+      ]
+    }
   }
 }
