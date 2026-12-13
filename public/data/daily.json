@@ -41204,5 +41204,316 @@
         ]
       ]
     }
+  },
+  "2026-12-12": {
+    "list": {
+      "id": "list_premier_league_club_promoted_2023_24",
+      "category": "PREMIER_LEAGUE",
+      "format": "LIST",
+      "prompt": "Name the clubs promoted to the Premier League for the 2023/24 season.",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/tables",
+        "retrievedAt": "2026-09-03T02:14:55.778Z"
+      },
+      "answers": [
+        {
+          "fullName": "Luton Town",
+          "lastName": "Luton",
+          "noAutoTokens": true,
+          "value": 26
+        },
+        {
+          "fullName": "Burnley",
+          "lastName": "Burnley",
+          "noAutoTokens": true,
+          "value": 24
+        },
+        {
+          "fullName": "Sheffield United",
+          "lastName": "Sheffield Utd",
+          "noAutoTokens": true,
+          "value": 16
+        }
+      ]
+    },
+    "career": {
+      "id": "career_jussi_j_skel_inen",
+      "category": "PREMIER_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 31,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jussi_Jääskeläinen",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "1992–1995",
+          "club": "MP",
+          "appearances": 64,
+          "goals": 0
+        },
+        {
+          "years": "1995–1997",
+          "club": "VPS",
+          "appearances": 54,
+          "goals": 0
+        },
+        {
+          "years": "1997–2012",
+          "club": "Bolton Wanderers",
+          "appearances": 474,
+          "goals": 0
+        },
+        {
+          "years": "2012–2015",
+          "club": "West Ham United",
+          "appearances": 57,
+          "goals": 0
+        },
+        {
+          "years": "2015–2017",
+          "club": "Wigan Athletic",
+          "appearances": 44,
+          "goals": 0
+        },
+        {
+          "years": "2017–2018",
+          "club": "ATK",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "answer": {
+        "fullName": "Jussi Jääskeläinen",
+        "lastName": "Jääskeläinen",
+        "aliases": [
+          "Jussi",
+          "Jääskeläinen"
+        ]
+      }
+    },
+    "career2": {
+      "id": "career_yannick_carrasco",
+      "category": "CHAMPIONS_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 183,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yannick_Carrasco",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "2010–2012",
+          "club": "Monaco B",
+          "appearances": 30,
+          "goals": 8
+        },
+        {
+          "years": "2012–2015",
+          "club": "Monaco",
+          "appearances": 81,
+          "goals": 15
+        },
+        {
+          "years": "2015–2018",
+          "club": "Atlético Madrid",
+          "appearances": 81,
+          "goals": 17
+        },
+        {
+          "years": "2018–2020",
+          "club": "Dalian Yifang",
+          "appearances": 50,
+          "goals": 24
+        },
+        {
+          "years": "2020",
+          "club": "Atlético Madrid",
+          "appearances": 15,
+          "goals": 1,
+          "loan": true
+        },
+        {
+          "years": "2020–2023",
+          "club": "Atlético Madrid",
+          "appearances": 102,
+          "goals": 19
+        },
+        {
+          "years": "2023–",
+          "club": "Al-Shabab",
+          "appearances": 69,
+          "goals": 27
+        }
+      ],
+      "answer": {
+        "fullName": "Yannick Carrasco",
+        "lastName": "Carrasco",
+        "aliases": [
+          "Yannick",
+          "Carrasco"
+        ]
+      }
+    },
+    "match": {
+      "id": "match_premier_league_2022-05-07_liverpool_tottenham_hotspur",
+      "category": "PREMIER_LEAGUE",
+      "format": "MATCH",
+      "prompt": "Who scored in this match?",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-10T04:04:44.112Z"
+      },
+      "match": {
+        "homeTeam": "Liverpool",
+        "awayTeam": "Tottenham Hotspur",
+        "homeScore": 1,
+        "awayScore": 1,
+        "date": "2022-05-07",
+        "dateLabel": "7 May 2022"
+      },
+      "answers": [
+        {
+          "fullName": "Son Heung-Min",
+          "lastName": "Son",
+          "goals": 1,
+          "team": "Tottenham Hotspur"
+        },
+        {
+          "fullName": "Luis Díaz",
+          "lastName": "Díaz",
+          "goals": 1,
+          "team": "Liverpool"
+        }
+      ]
+    },
+    "squad": {
+      "id": "squad_premier_league_2025-04-12_manchester_city_crystal_palace_home",
+      "category": "PREMIER_LEAGUE",
+      "format": "SQUAD",
+      "prompt": "Name the starting XI.",
+      "maxWrong": 6,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-20T02:59:25.884Z"
+      },
+      "squad": {
+        "team": "Manchester City",
+        "opponent": "Crystal Palace",
+        "home": true,
+        "teamScore": 5,
+        "opponentScore": 2,
+        "date": "2025-04-12",
+        "dateLabel": "12 April 2025",
+        "formation": "4-2-3-1"
+      },
+      "answers": [
+        {
+          "fullName": "Ederson",
+          "lastName": "Santana de Moraes",
+          "shirtNumber": 31,
+          "position": "G"
+        },
+        {
+          "fullName": "Rico Lewis",
+          "lastName": "Lewis",
+          "shirtNumber": 82,
+          "position": "D"
+        },
+        {
+          "fullName": "Rúben Dias",
+          "lastName": "dos Santos Gato Alves Dias",
+          "shirtNumber": 3,
+          "position": "D"
+        },
+        {
+          "fullName": "Josko Gvardiol",
+          "lastName": "Gvardiol",
+          "shirtNumber": 24,
+          "position": "D"
+        },
+        {
+          "fullName": "Nico O'Reilly",
+          "lastName": "O'Reilly",
+          "shirtNumber": 75,
+          "position": "D"
+        },
+        {
+          "fullName": "Mateo Kovacic",
+          "lastName": "Kovacic",
+          "shirtNumber": 8,
+          "position": "M"
+        },
+        {
+          "fullName": "Nico González",
+          "lastName": "González",
+          "shirtNumber": 14,
+          "position": "M"
+        },
+        {
+          "fullName": "James McAtee",
+          "lastName": "McAtee",
+          "shirtNumber": 87,
+          "position": "M"
+        },
+        {
+          "fullName": "Ilkay Gündogan",
+          "lastName": "Gündogan",
+          "shirtNumber": 19,
+          "position": "M"
+        },
+        {
+          "fullName": "Omar Marmoush",
+          "lastName": "Marmoush",
+          "shirtNumber": 7,
+          "position": "M"
+        },
+        {
+          "fullName": "Kevin De Bruyne",
+          "lastName": "De Bruyne",
+          "shirtNumber": 17,
+          "position": "F"
+        }
+      ],
+      "lines": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8,
+          9
+        ],
+        [
+          10
+        ]
+      ]
+    }
   }
 }
