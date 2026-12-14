@@ -41515,5 +41515,375 @@
         ]
       ]
     }
+  },
+  "2026-12-13": {
+    "list": {
+      "id": "list_premier_league_stat_shots_2016_17_10",
+      "category": "PREMIER_LEAGUE",
+      "format": "LIST",
+      "prompt": "Name the top 5 players with the most shots in the Premier League in the 2016/17 season.",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/stats",
+        "retrievedAt": "2026-09-03T03:48:51.222Z"
+      },
+      "answers": [
+        {
+          "fullName": "Sergio Agüero",
+          "lastName": "Agüero",
+          "value": 139,
+          "rank": 1
+        },
+        {
+          "fullName": "Christian Eriksen",
+          "lastName": "Eriksen",
+          "value": 133,
+          "rank": 2
+        },
+        {
+          "fullName": "Alexis Sánchez",
+          "lastName": "Sánchez",
+          "value": 129,
+          "rank": 3
+        },
+        {
+          "fullName": "Gylfi Sigurdsson",
+          "lastName": "Sigurdsson",
+          "value": 116,
+          "rank": 4
+        },
+        {
+          "fullName": "Zlatan Ibrahimovic",
+          "lastName": "Ibrahimovic",
+          "value": 115,
+          "rank": 5
+        }
+      ]
+    },
+    "career": {
+      "id": "career_ian_harte",
+      "category": "PREMIER_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 113,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ian_Harte",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "1996–2004",
+          "club": "Leeds United",
+          "appearances": 213,
+          "goals": 28
+        },
+        {
+          "years": "2004–2007",
+          "club": "Levante",
+          "appearances": 66,
+          "goals": 10
+        },
+        {
+          "years": "2007–2008",
+          "club": "Sunderland",
+          "appearances": 8,
+          "goals": 0
+        },
+        {
+          "years": "2008–2009",
+          "club": "Blackpool",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "years": "2009–2010",
+          "club": "Carlisle United",
+          "appearances": 52,
+          "goals": 19
+        },
+        {
+          "years": "2010–2013",
+          "club": "Reading",
+          "appearances": 88,
+          "goals": 15
+        },
+        {
+          "years": "2013–2015",
+          "club": "AFC Bournemouth",
+          "appearances": 28,
+          "goals": 1
+        }
+      ],
+      "answer": {
+        "fullName": "Ian Harte",
+        "lastName": "Harte",
+        "aliases": [
+          "Ian",
+          "Harte"
+        ]
+      }
+    },
+    "career2": {
+      "id": "career_brian_deane",
+      "category": "PREMIER_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 71,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brian_Deane",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "1985–1988",
+          "club": "Doncaster Rovers",
+          "appearances": 66,
+          "goals": 12
+        },
+        {
+          "years": "1988–1993",
+          "club": "Sheffield United",
+          "appearances": 197,
+          "goals": 82
+        },
+        {
+          "years": "1993–1997",
+          "club": "Leeds United",
+          "appearances": 138,
+          "goals": 32
+        },
+        {
+          "years": "1997–1998",
+          "club": "Sheffield United",
+          "appearances": 24,
+          "goals": 11
+        },
+        {
+          "years": "1998",
+          "club": "Benfica",
+          "appearances": 18,
+          "goals": 7
+        },
+        {
+          "years": "1998–2001",
+          "club": "Middlesbrough",
+          "appearances": 87,
+          "goals": 18
+        },
+        {
+          "years": "2001–2003",
+          "club": "Leicester City",
+          "appearances": 52,
+          "goals": 19
+        },
+        {
+          "years": "2003–2004",
+          "club": "West Ham United",
+          "appearances": 26,
+          "goals": 6
+        },
+        {
+          "years": "2004–2005",
+          "club": "Leeds United",
+          "appearances": 31,
+          "goals": 6
+        },
+        {
+          "years": "2005",
+          "club": "Sunderland",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "years": "2005",
+          "club": "Perth Glory",
+          "appearances": 7,
+          "goals": 1
+        },
+        {
+          "years": "2005–2006",
+          "club": "Sheffield United",
+          "appearances": 2,
+          "goals": 0
+        }
+      ],
+      "answer": {
+        "fullName": "Brian Deane",
+        "lastName": "Deane",
+        "aliases": [
+          "Brian",
+          "Deane"
+        ]
+      }
+    },
+    "match": {
+      "id": "match_premier_league_2023-08-19_liverpool_bournemouth",
+      "category": "PREMIER_LEAGUE",
+      "format": "MATCH",
+      "prompt": "Who scored in this match?",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-10T04:04:44.112Z"
+      },
+      "match": {
+        "homeTeam": "Liverpool",
+        "awayTeam": "Bournemouth",
+        "homeScore": 3,
+        "awayScore": 1,
+        "date": "2023-08-19",
+        "dateLabel": "19 August 2023"
+      },
+      "answers": [
+        {
+          "fullName": "Antoine Semenyo",
+          "lastName": "Semenyo",
+          "goals": 1,
+          "team": "Bournemouth"
+        },
+        {
+          "fullName": "Luis Díaz",
+          "lastName": "Díaz",
+          "goals": 1,
+          "team": "Liverpool"
+        },
+        {
+          "fullName": "Mohamed Salah",
+          "lastName": "Salah Hamed Mahrous Ghaly",
+          "goals": 1,
+          "team": "Liverpool"
+        },
+        {
+          "fullName": "Diogo Jota",
+          "lastName": "Teixeira da Silva",
+          "goals": 1,
+          "team": "Liverpool"
+        }
+      ]
+    },
+    "squad": {
+      "id": "squad_premier_league_2025-01-25_liverpool_ipswich_town_home",
+      "category": "PREMIER_LEAGUE",
+      "format": "SQUAD",
+      "prompt": "Name the starting XI.",
+      "maxWrong": 6,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-20T02:59:25.884Z"
+      },
+      "squad": {
+        "team": "Liverpool",
+        "opponent": "Ipswich Town",
+        "home": true,
+        "teamScore": 4,
+        "opponentScore": 1,
+        "date": "2025-01-25",
+        "dateLabel": "25 January 2025",
+        "formation": "4-2-3-1"
+      },
+      "answers": [
+        {
+          "fullName": "Alisson Becker",
+          "lastName": "Becker",
+          "shirtNumber": 1,
+          "position": "G"
+        },
+        {
+          "fullName": "Trent Alexander-Arnold",
+          "lastName": "Alexander-Arnold",
+          "shirtNumber": 66,
+          "position": "D"
+        },
+        {
+          "fullName": "Ibrahima Konaté",
+          "lastName": "Konaté",
+          "shirtNumber": 5,
+          "position": "D"
+        },
+        {
+          "fullName": "Virgil van Dijk",
+          "lastName": "van Dijk",
+          "shirtNumber": 4,
+          "position": "D"
+        },
+        {
+          "fullName": "Andy Robertson",
+          "lastName": "Robertson",
+          "shirtNumber": 26,
+          "position": "D"
+        },
+        {
+          "fullName": "Ryan Gravenberch",
+          "lastName": "Gravenberch",
+          "shirtNumber": 38,
+          "position": "M"
+        },
+        {
+          "fullName": "Alexis Mac Allister",
+          "lastName": "Mac Allister",
+          "shirtNumber": 10,
+          "position": "M"
+        },
+        {
+          "fullName": "Mohamed Salah",
+          "lastName": "Salah Hamed Mahrous Ghaly",
+          "shirtNumber": 11,
+          "position": "M"
+        },
+        {
+          "fullName": "Dominik Szoboszlai",
+          "lastName": "Szoboszlai",
+          "shirtNumber": 8,
+          "position": "M"
+        },
+        {
+          "fullName": "Cody Gakpo",
+          "lastName": "Gakpo",
+          "shirtNumber": 18,
+          "position": "M"
+        },
+        {
+          "fullName": "Luis Díaz",
+          "lastName": "Díaz",
+          "shirtNumber": 7,
+          "position": "F"
+        }
+      ],
+      "lines": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8,
+          9
+        ],
+        [
+          10
+        ]
+      ]
+    }
   }
 }
