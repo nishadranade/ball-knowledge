@@ -41885,5 +41885,363 @@
         ]
       ]
     }
+  },
+  "2026-12-14": {
+    "list": {
+      "id": "list_premier_league_appearances_club_west_ham_united_10",
+      "category": "PREMIER_LEAGUE",
+      "format": "LIST",
+      "prompt": "Name the top 5 appearance makers for West Ham United in the Premier League.",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/stats",
+        "retrievedAt": "2026-09-03T00:22:40.951Z"
+      },
+      "answers": [
+        {
+          "fullName": "Mark Noble",
+          "lastName": "Noble",
+          "value": 414,
+          "rank": 1
+        },
+        {
+          "fullName": "Aaron Cresswell",
+          "lastName": "Cresswell",
+          "value": 312,
+          "rank": 2
+        },
+        {
+          "fullName": "Michail Antonio",
+          "lastName": "Antonio",
+          "value": 268,
+          "rank": 3
+        },
+        {
+          "fullName": "Jarrod Bowen",
+          "lastName": "Bowen",
+          "value": 231,
+          "rank": 4
+        },
+        {
+          "fullName": "Tomás Soucek",
+          "lastName": "Soucek",
+          "value": 229,
+          "rank": 5
+        }
+      ]
+    },
+    "career": {
+      "id": "career_papu_g_mez",
+      "category": "CHAMPIONS_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 183,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Papu_Gómez",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "2005–2009",
+          "club": "Arsenal de Sarandí",
+          "appearances": 77,
+          "goals": 12
+        },
+        {
+          "years": "2009–2010",
+          "club": "San Lorenzo",
+          "appearances": 48,
+          "goals": 8
+        },
+        {
+          "years": "2010–2013",
+          "club": "Catania",
+          "appearances": 106,
+          "goals": 16
+        },
+        {
+          "years": "2013–2014",
+          "club": "Metalist Kharkiv",
+          "appearances": 23,
+          "goals": 3
+        },
+        {
+          "years": "2014–2021",
+          "club": "Atalanta",
+          "appearances": 209,
+          "goals": 50
+        },
+        {
+          "years": "2021–2023",
+          "club": "Sevilla",
+          "appearances": 66,
+          "goals": 9
+        },
+        {
+          "years": "2023–2024",
+          "club": "Monza",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "years": "2025–",
+          "club": "Padova",
+          "appearances": 9,
+          "goals": 0
+        }
+      ],
+      "answer": {
+        "fullName": "Papu Gómez",
+        "lastName": "Gómez",
+        "aliases": [
+          "Papu",
+          "Gómez"
+        ]
+      }
+    },
+    "career2": {
+      "id": "career_teddy_sheringham",
+      "category": "PREMIER_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 13,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Teddy_Sheringham",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "1983–1991",
+          "club": "Millwall",
+          "appearances": 220,
+          "goals": 93
+        },
+        {
+          "years": "1985",
+          "club": "Aldershot",
+          "appearances": 5,
+          "goals": 0,
+          "loan": true
+        },
+        {
+          "years": "1985",
+          "club": "Djurgårdens IF",
+          "appearances": 21,
+          "goals": 13,
+          "loan": true
+        },
+        {
+          "years": "1991–1992",
+          "club": "Nottingham Forest",
+          "appearances": 42,
+          "goals": 14
+        },
+        {
+          "years": "1992–1997",
+          "club": "Tottenham Hotspur",
+          "appearances": 166,
+          "goals": 75
+        },
+        {
+          "years": "1997–2001",
+          "club": "Manchester United",
+          "appearances": 104,
+          "goals": 31
+        },
+        {
+          "years": "2001–2003",
+          "club": "Tottenham Hotspur",
+          "appearances": 70,
+          "goals": 22
+        },
+        {
+          "years": "2003–2004",
+          "club": "Portsmouth",
+          "appearances": 32,
+          "goals": 9
+        },
+        {
+          "years": "2004–2007",
+          "club": "West Ham United",
+          "appearances": 76,
+          "goals": 28
+        },
+        {
+          "years": "2007–2008",
+          "club": "Colchester United",
+          "appearances": 19,
+          "goals": 3
+        },
+        {
+          "years": "2015",
+          "club": "Stevenage",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "answer": {
+        "fullName": "Teddy Sheringham",
+        "lastName": "Sheringham",
+        "aliases": [
+          "Teddy",
+          "Sheringham"
+        ]
+      }
+    },
+    "match": {
+      "id": "match_premier_league_2023-11-25_manchester_city_liverpool",
+      "category": "PREMIER_LEAGUE",
+      "format": "MATCH",
+      "prompt": "Who scored in this match?",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-10T04:04:44.112Z"
+      },
+      "match": {
+        "homeTeam": "Manchester City",
+        "awayTeam": "Liverpool",
+        "homeScore": 1,
+        "awayScore": 1,
+        "date": "2023-11-25",
+        "dateLabel": "25 November 2023"
+      },
+      "answers": [
+        {
+          "fullName": "Erling Haaland",
+          "lastName": "Haaland",
+          "goals": 1,
+          "team": "Manchester City"
+        },
+        {
+          "fullName": "Trent Alexander-Arnold",
+          "lastName": "Alexander-Arnold",
+          "goals": 1,
+          "team": "Liverpool"
+        }
+      ]
+    },
+    "squad": {
+      "id": "squad_premier_league_2023-05-13_aston_villa_tottenham_hotspur_away",
+      "category": "PREMIER_LEAGUE",
+      "format": "SQUAD",
+      "prompt": "Name the starting XI.",
+      "maxWrong": 6,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-20T02:59:25.884Z"
+      },
+      "squad": {
+        "team": "Tottenham Hotspur",
+        "opponent": "Aston Villa",
+        "home": false,
+        "teamScore": 1,
+        "opponentScore": 2,
+        "date": "2023-05-13",
+        "dateLabel": "13 May 2023",
+        "formation": "3-4-3"
+      },
+      "answers": [
+        {
+          "fullName": "Fraser Forster",
+          "lastName": "Forster",
+          "shirtNumber": 20,
+          "position": "G"
+        },
+        {
+          "fullName": "Emerson Royal",
+          "lastName": "Leite de Souza Júnior",
+          "shirtNumber": 12,
+          "position": "D"
+        },
+        {
+          "fullName": "Cristian Romero",
+          "lastName": "Romero",
+          "shirtNumber": 17,
+          "position": "D"
+        },
+        {
+          "fullName": "Clément Lenglet",
+          "lastName": "Lenglet",
+          "shirtNumber": 34,
+          "position": "D"
+        },
+        {
+          "fullName": "Pedro Porro",
+          "lastName": "Porro",
+          "shirtNumber": 23,
+          "position": "M"
+        },
+        {
+          "fullName": "Oliver Skipp",
+          "lastName": "Skipp",
+          "shirtNumber": 4,
+          "position": "M"
+        },
+        {
+          "fullName": "Pierre-Emile Højbjerg",
+          "lastName": "Højbjerg",
+          "shirtNumber": 5,
+          "position": "M"
+        },
+        {
+          "fullName": "Ben Davies",
+          "lastName": "Davies",
+          "shirtNumber": 33,
+          "position": "M"
+        },
+        {
+          "fullName": "Richarlison",
+          "lastName": "de Andrade",
+          "shirtNumber": 9,
+          "position": "F"
+        },
+        {
+          "fullName": "Harry Kane",
+          "lastName": "Kane",
+          "shirtNumber": 10,
+          "position": "F"
+        },
+        {
+          "fullName": "Son Heung-Min",
+          "lastName": "Son",
+          "shirtNumber": 7,
+          "position": "F"
+        }
+      ],
+      "lines": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          8,
+          9,
+          10
+        ]
+      ]
+    }
   }
 }
