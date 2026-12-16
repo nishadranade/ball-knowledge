@@ -42243,5 +42243,336 @@
         ]
       ]
     }
+  },
+  "2026-12-15": {
+    "list": {
+      "id": "list_premier_league_appearances_country_denmark_10",
+      "category": "PREMIER_LEAGUE",
+      "format": "LIST",
+      "prompt": "Name the top 5 Danish appearance makers in Premier League history.",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/stats",
+        "retrievedAt": "2026-09-03T00:22:40.951Z"
+      },
+      "answers": [
+        {
+          "fullName": "Thomas Sørensen",
+          "lastName": "Sørensen",
+          "value": 363,
+          "rank": 1
+        },
+        {
+          "fullName": "Christian Eriksen",
+          "lastName": "Eriksen",
+          "value": 310,
+          "rank": 2
+        },
+        {
+          "fullName": "Peter Schmeichel",
+          "lastName": "Schmeichel",
+          "value": 310,
+          "rank": 3
+        },
+        {
+          "fullName": "Kasper Schmeichel",
+          "lastName": "Schmeichel",
+          "value": 284,
+          "rank": 4
+        },
+        {
+          "fullName": "Pierre-Emile Højbjerg",
+          "lastName": "Højbjerg",
+          "value": 254,
+          "rank": 5
+        }
+      ]
+    },
+    "career": {
+      "id": "career_eric_dier",
+      "category": "PREMIER_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 100,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eric_Dier",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "2012–2014",
+          "club": "Sporting CP B",
+          "appearances": 16,
+          "goals": 2
+        },
+        {
+          "years": "2012–2014",
+          "club": "Sporting CP",
+          "appearances": 27,
+          "goals": 1
+        },
+        {
+          "years": "2014–2024",
+          "club": "Tottenham Hotspur",
+          "appearances": 274,
+          "goals": 12
+        },
+        {
+          "years": "2024",
+          "club": "Bayern Munich",
+          "appearances": 15,
+          "goals": 0,
+          "loan": true
+        },
+        {
+          "years": "2024–2025",
+          "club": "Bayern Munich",
+          "appearances": 21,
+          "goals": 2
+        },
+        {
+          "years": "2025–",
+          "club": "Monaco",
+          "appearances": 9,
+          "goals": 1
+        }
+      ],
+      "answer": {
+        "fullName": "Eric Dier",
+        "lastName": "Dier",
+        "aliases": [
+          "Eric",
+          "Dier"
+        ]
+      }
+    },
+    "career2": {
+      "id": "career_thomas_s_rensen",
+      "category": "PREMIER_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 55,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Sørensen",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "1993–1998",
+          "club": "OB",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "years": "1995–1997",
+          "club": "Vejle",
+          "appearances": 6,
+          "goals": 0,
+          "loan": true
+        },
+        {
+          "years": "1997–1998",
+          "club": "Svendborg",
+          "appearances": 45,
+          "goals": 0,
+          "loan": true
+        },
+        {
+          "years": "1998–2003",
+          "club": "Sunderland",
+          "appearances": 171,
+          "goals": 0
+        },
+        {
+          "years": "2003–2008",
+          "club": "Aston Villa",
+          "appearances": 139,
+          "goals": 0
+        },
+        {
+          "years": "2008–2015",
+          "club": "Stoke City",
+          "appearances": 99,
+          "goals": 0
+        },
+        {
+          "years": "2015–2017",
+          "club": "Melbourne City",
+          "appearances": 37,
+          "goals": 0
+        }
+      ],
+      "answer": {
+        "fullName": "Thomas Sørensen",
+        "lastName": "Sørensen",
+        "aliases": [
+          "Thomas",
+          "Sørensen"
+        ]
+      }
+    },
+    "match": {
+      "id": "match_premier_league_2021-12-04_watford_manchester_city",
+      "category": "PREMIER_LEAGUE",
+      "format": "MATCH",
+      "prompt": "Who scored in this match?",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-10T04:04:44.112Z"
+      },
+      "match": {
+        "homeTeam": "Watford",
+        "awayTeam": "Manchester City",
+        "homeScore": 1,
+        "awayScore": 3,
+        "date": "2021-12-04",
+        "dateLabel": "4 December 2021"
+      },
+      "answers": [
+        {
+          "fullName": "Raheem Sterling",
+          "lastName": "Sterling",
+          "goals": 1,
+          "team": "Manchester City"
+        },
+        {
+          "fullName": "Bernardo Silva",
+          "lastName": "Mota Veiga de Carvalho e Silva",
+          "goals": 2,
+          "team": "Manchester City"
+        },
+        {
+          "fullName": "Cucho Hernández",
+          "lastName": "Hernández",
+          "goals": 1,
+          "team": "Watford"
+        }
+      ]
+    },
+    "squad": {
+      "id": "squad_premier_league_2024-11-03_manchester_united_chelsea_home",
+      "category": "PREMIER_LEAGUE",
+      "format": "SQUAD",
+      "prompt": "Name the starting XI.",
+      "maxWrong": 6,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-20T02:59:25.884Z"
+      },
+      "squad": {
+        "team": "Manchester United",
+        "opponent": "Chelsea",
+        "home": true,
+        "teamScore": 1,
+        "opponentScore": 1,
+        "date": "2024-11-03",
+        "dateLabel": "3 November 2024",
+        "formation": "4-2-3-1"
+      },
+      "answers": [
+        {
+          "fullName": "André Onana",
+          "lastName": "Onana",
+          "shirtNumber": 24,
+          "position": "G"
+        },
+        {
+          "fullName": "Diogo Dalot",
+          "lastName": "Dalot Teixeira",
+          "shirtNumber": 20,
+          "position": "D"
+        },
+        {
+          "fullName": "Matthijs de Ligt",
+          "lastName": "de Ligt",
+          "shirtNumber": 4,
+          "position": "D"
+        },
+        {
+          "fullName": "Lisandro Martínez",
+          "lastName": "Martínez",
+          "shirtNumber": 6,
+          "position": "D"
+        },
+        {
+          "fullName": "Noussair Mazraoui",
+          "lastName": "Mazraoui",
+          "shirtNumber": 3,
+          "position": "D"
+        },
+        {
+          "fullName": "Casemiro",
+          "lastName": "Casimiro",
+          "shirtNumber": 18,
+          "position": "M"
+        },
+        {
+          "fullName": "Manuel Ugarte",
+          "lastName": "Ugarte",
+          "shirtNumber": 25,
+          "position": "M"
+        },
+        {
+          "fullName": "Alejandro Garnacho",
+          "lastName": "Garnacho",
+          "shirtNumber": 17,
+          "position": "M"
+        },
+        {
+          "fullName": "Bruno Fernandes",
+          "lastName": "Borges Fernandes",
+          "shirtNumber": 8,
+          "position": "M"
+        },
+        {
+          "fullName": "Marcus Rashford",
+          "lastName": "Rashford",
+          "shirtNumber": 10,
+          "position": "M"
+        },
+        {
+          "fullName": "Rasmus Højlund",
+          "lastName": "Højlund",
+          "shirtNumber": 9,
+          "position": "F"
+        }
+      ],
+      "lines": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8,
+          9
+        ],
+        [
+          10
+        ]
+      ]
+    }
   }
 }
