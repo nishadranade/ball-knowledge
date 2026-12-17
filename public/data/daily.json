@@ -42908,5 +42908,348 @@
         ]
       ]
     }
+  },
+  "2026-12-17": {
+    "list": {
+      "id": "list_premier_league_transfer_everton",
+      "category": "PREMIER_LEAGUE",
+      "format": "LIST",
+      "prompt": "Name the top 5 most expensive players Everton have signed.",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Everton_F.C._records_and_statistics",
+        "retrievedAt": "2026-09-03T03:16:39.048Z"
+      },
+      "answers": [
+        {
+          "fullName": "Gylfi Sigurðsson",
+          "lastName": "Sigurðsson",
+          "value": 45
+        },
+        {
+          "fullName": "Richarlison",
+          "lastName": "Richarlison",
+          "value": 35
+        },
+        {
+          "fullName": "Amadou Onana",
+          "lastName": "Onana",
+          "value": 30
+        },
+        {
+          "fullName": "Romelu Lukaku",
+          "lastName": "Lukaku",
+          "value": 28
+        },
+        {
+          "fullName": "Alex Iwobi",
+          "lastName": "Iwobi",
+          "value": 28
+        }
+      ]
+    },
+    "career": {
+      "id": "career_leonardo_bonucci",
+      "category": "CHAMPIONS_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 7,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Leonardo_Bonucci",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "2005–2006",
+          "club": "Viterbese",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "years": "2005–2006",
+          "club": "Inter Milan",
+          "appearances": 1,
+          "goals": 0,
+          "loan": true
+        },
+        {
+          "years": "2006–2009",
+          "club": "Inter Milan",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "years": "2007–2009",
+          "club": "Treviso",
+          "appearances": 40,
+          "goals": 4,
+          "loan": true
+        },
+        {
+          "years": "2009",
+          "club": "Pisa",
+          "appearances": 18,
+          "goals": 1,
+          "loan": true
+        },
+        {
+          "years": "2009",
+          "club": "Genoa",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "years": "2009–2010",
+          "club": "Bari",
+          "appearances": 38,
+          "goals": 1
+        },
+        {
+          "years": "2010–2017",
+          "club": "Juventus",
+          "appearances": 227,
+          "goals": 15
+        },
+        {
+          "years": "2017–2018",
+          "club": "AC Milan",
+          "appearances": 35,
+          "goals": 2
+        },
+        {
+          "years": "2018–2023",
+          "club": "Juventus",
+          "appearances": 130,
+          "goals": 14
+        },
+        {
+          "years": "2023–2024",
+          "club": "Union Berlin",
+          "appearances": 7,
+          "goals": 1
+        },
+        {
+          "years": "2024",
+          "club": "Fenerbahçe",
+          "appearances": 8,
+          "goals": 0
+        }
+      ],
+      "answer": {
+        "fullName": "Leonardo Bonucci",
+        "lastName": "Bonucci",
+        "aliases": [
+          "Leonardo",
+          "Bonucci"
+        ]
+      }
+    },
+    "career2": {
+      "id": "career_pedri",
+      "category": "CHAMPIONS_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 100,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pedri",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "2019–2020",
+          "club": "Las Palmas",
+          "appearances": 36,
+          "goals": 4
+        },
+        {
+          "years": "2020–",
+          "club": "Barcelona",
+          "appearances": 165,
+          "goals": 22
+        }
+      ],
+      "answer": {
+        "fullName": "Pedri",
+        "lastName": "Pedri",
+        "aliases": [
+          "Pedri"
+        ]
+      }
+    },
+    "match": {
+      "id": "match_premier_league_2024-01-13_newcastle_united_manchester_city",
+      "category": "PREMIER_LEAGUE",
+      "format": "MATCH",
+      "prompt": "Who scored in this match?",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-10T04:04:44.112Z"
+      },
+      "match": {
+        "homeTeam": "Newcastle United",
+        "awayTeam": "Manchester City",
+        "homeScore": 2,
+        "awayScore": 3,
+        "date": "2024-01-13",
+        "dateLabel": "13 January 2024"
+      },
+      "answers": [
+        {
+          "fullName": "Bernardo Silva",
+          "lastName": "Mota Veiga de Carvalho e Silva",
+          "goals": 1,
+          "team": "Manchester City"
+        },
+        {
+          "fullName": "Alexander Isak",
+          "lastName": "Isak",
+          "goals": 1,
+          "team": "Newcastle United"
+        },
+        {
+          "fullName": "Anthony Gordon",
+          "lastName": "Gordon",
+          "goals": 1,
+          "team": "Newcastle United"
+        },
+        {
+          "fullName": "Kevin De Bruyne",
+          "lastName": "De Bruyne",
+          "goals": 1,
+          "team": "Manchester City"
+        },
+        {
+          "fullName": "Oscar Bobb",
+          "lastName": "Bobb",
+          "goals": 1,
+          "team": "Manchester City"
+        }
+      ]
+    },
+    "squad": {
+      "id": "squad_premier_league_2024-10-19_manchester_united_brentford_home",
+      "category": "PREMIER_LEAGUE",
+      "format": "SQUAD",
+      "prompt": "Name the starting XI.",
+      "maxWrong": 6,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-20T02:59:25.884Z"
+      },
+      "squad": {
+        "team": "Manchester United",
+        "opponent": "Brentford",
+        "home": true,
+        "teamScore": 2,
+        "opponentScore": 1,
+        "date": "2024-10-19",
+        "dateLabel": "19 October 2024",
+        "formation": "4-2-3-1"
+      },
+      "answers": [
+        {
+          "fullName": "André Onana",
+          "lastName": "Onana",
+          "shirtNumber": 24,
+          "position": "G"
+        },
+        {
+          "fullName": "Diogo Dalot",
+          "lastName": "Dalot Teixeira",
+          "shirtNumber": 20,
+          "position": "D"
+        },
+        {
+          "fullName": "Matthijs de Ligt",
+          "lastName": "de Ligt",
+          "shirtNumber": 4,
+          "position": "D"
+        },
+        {
+          "fullName": "Jonny Evans",
+          "lastName": "Evans",
+          "shirtNumber": 35,
+          "position": "D"
+        },
+        {
+          "fullName": "Lisandro Martínez",
+          "lastName": "Martínez",
+          "shirtNumber": 6,
+          "position": "D"
+        },
+        {
+          "fullName": "Christian Eriksen",
+          "lastName": "Eriksen",
+          "shirtNumber": 14,
+          "position": "M"
+        },
+        {
+          "fullName": "Casemiro",
+          "lastName": "Casimiro",
+          "shirtNumber": 18,
+          "position": "M"
+        },
+        {
+          "fullName": "Marcus Rashford",
+          "lastName": "Rashford",
+          "shirtNumber": 10,
+          "position": "M"
+        },
+        {
+          "fullName": "Bruno Fernandes",
+          "lastName": "Borges Fernandes",
+          "shirtNumber": 8,
+          "position": "M"
+        },
+        {
+          "fullName": "Alejandro Garnacho",
+          "lastName": "Garnacho",
+          "shirtNumber": 17,
+          "position": "M"
+        },
+        {
+          "fullName": "Rasmus Højlund",
+          "lastName": "Højlund",
+          "shirtNumber": 9,
+          "position": "F"
+        }
+      ],
+      "lines": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8,
+          9
+        ],
+        [
+          10
+        ]
+      ]
+    }
   }
 }
