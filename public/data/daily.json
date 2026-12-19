@@ -43573,5 +43573,342 @@
         ]
       ]
     }
+  },
+  "2026-12-19": {
+    "list": {
+      "id": "list_premier_league_stat_interceptions_2017_18_10",
+      "category": "PREMIER_LEAGUE",
+      "format": "LIST",
+      "prompt": "Name the top 5 players with the most interceptions in the Premier League in the 2017/18 season.",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/stats",
+        "retrievedAt": "2026-09-03T03:48:51.222Z"
+      },
+      "answers": [
+        {
+          "fullName": "N'Golo Kanté",
+          "lastName": "Kanté",
+          "value": 85,
+          "rank": 1
+        },
+        {
+          "fullName": "Yohan Cabaye",
+          "lastName": "Cabaye",
+          "value": 79,
+          "rank": 2
+        },
+        {
+          "fullName": "Zanka",
+          "lastName": "Zanka",
+          "value": 76,
+          "rank": 3
+        },
+        {
+          "fullName": "Christopher Schindler",
+          "lastName": "Schindler",
+          "value": 75,
+          "rank": 4
+        },
+        {
+          "fullName": "Lewis Dunk",
+          "lastName": "Dunk",
+          "value": 71,
+          "rank": 5
+        },
+        {
+          "fullName": "Luka Milivojevic",
+          "lastName": "Milivojevic",
+          "value": 71,
+          "rank": 6
+        }
+      ]
+    },
+    "career": {
+      "id": "career_j_r_my_doku",
+      "category": "PREMIER_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 183,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jérémy_Doku",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "2018–2020",
+          "club": "Anderlecht",
+          "appearances": 34,
+          "goals": 5
+        },
+        {
+          "years": "2020–2023",
+          "club": "Rennes",
+          "appearances": 75,
+          "goals": 10
+        },
+        {
+          "years": "2023–",
+          "club": "Manchester City",
+          "appearances": 88,
+          "goals": 11
+        }
+      ],
+      "answer": {
+        "fullName": "Jérémy Doku",
+        "lastName": "Doku",
+        "aliases": [
+          "Jérémy",
+          "Doku"
+        ]
+      }
+    },
+    "career2": {
+      "id": "career_davide_zappacosta",
+      "category": "CHAMPIONS_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 149,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Davide_Zappacosta",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "2010–2011",
+          "club": "Isola Liri",
+          "appearances": 14,
+          "goals": 1
+        },
+        {
+          "years": "2011–2012",
+          "club": "Atalanta",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "years": "2011–2012",
+          "club": "Avellino",
+          "appearances": 27,
+          "goals": 0,
+          "loan": true
+        },
+        {
+          "years": "2012–2014",
+          "club": "Avellino",
+          "appearances": 58,
+          "goals": 3
+        },
+        {
+          "years": "2014–2015",
+          "club": "Atalanta",
+          "appearances": 29,
+          "goals": 3
+        },
+        {
+          "years": "2015–2017",
+          "club": "Torino",
+          "appearances": 56,
+          "goals": 2
+        },
+        {
+          "years": "2017–2021",
+          "club": "Chelsea",
+          "appearances": 26,
+          "goals": 1
+        },
+        {
+          "years": "2019–2020",
+          "club": "Roma",
+          "appearances": 9,
+          "goals": 0,
+          "loan": true
+        },
+        {
+          "years": "2020–2021",
+          "club": "Genoa",
+          "appearances": 25,
+          "goals": 4,
+          "loan": true
+        },
+        {
+          "years": "2021–",
+          "club": "Atalanta",
+          "appearances": 151,
+          "goals": 14
+        }
+      ],
+      "answer": {
+        "fullName": "Davide Zappacosta",
+        "lastName": "Zappacosta",
+        "aliases": [
+          "Davide",
+          "Zappacosta"
+        ]
+      }
+    },
+    "match": {
+      "id": "match_premier_league_2024-02-12_crystal_palace_chelsea",
+      "category": "PREMIER_LEAGUE",
+      "format": "MATCH",
+      "prompt": "Who scored in this match?",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-10T04:04:44.112Z"
+      },
+      "match": {
+        "homeTeam": "Crystal Palace",
+        "awayTeam": "Chelsea",
+        "homeScore": 1,
+        "awayScore": 3,
+        "date": "2024-02-12",
+        "dateLabel": "12 February 2024"
+      },
+      "answers": [
+        {
+          "fullName": "Jefferson Lerma",
+          "lastName": "Lerma",
+          "goals": 1,
+          "team": "Crystal Palace"
+        },
+        {
+          "fullName": "Conor Gallagher",
+          "lastName": "Gallagher",
+          "goals": 2,
+          "team": "Chelsea"
+        },
+        {
+          "fullName": "Enzo Fernández",
+          "lastName": "Fernández",
+          "goals": 1,
+          "team": "Chelsea"
+        }
+      ]
+    },
+    "squad": {
+      "id": "squad_premier_league_2023-04-01_chelsea_aston_villa_home",
+      "category": "PREMIER_LEAGUE",
+      "format": "SQUAD",
+      "prompt": "Name the starting XI.",
+      "maxWrong": 6,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-20T02:59:25.884Z"
+      },
+      "squad": {
+        "team": "Chelsea",
+        "opponent": "Aston Villa",
+        "home": true,
+        "teamScore": 0,
+        "opponentScore": 2,
+        "date": "2023-04-01",
+        "dateLabel": "1 April 2023",
+        "formation": "3-4-2-1"
+      },
+      "answers": [
+        {
+          "fullName": "Kepa Arrizabalaga",
+          "lastName": "Arrizabalaga",
+          "shirtNumber": 1,
+          "position": "G"
+        },
+        {
+          "fullName": "Reece James",
+          "lastName": "James",
+          "shirtNumber": 24,
+          "position": "D"
+        },
+        {
+          "fullName": "Kalidou Koulibaly",
+          "lastName": "Koulibaly",
+          "shirtNumber": 26,
+          "position": "D"
+        },
+        {
+          "fullName": "Marc Cucurella",
+          "lastName": "Cucurella",
+          "shirtNumber": 32,
+          "position": "D"
+        },
+        {
+          "fullName": "Ruben Loftus-Cheek",
+          "lastName": "Loftus-Cheek",
+          "shirtNumber": 12,
+          "position": "M"
+        },
+        {
+          "fullName": "Enzo Fernández",
+          "lastName": "Fernández",
+          "shirtNumber": 5,
+          "position": "M"
+        },
+        {
+          "fullName": "Mateo Kovacic",
+          "lastName": "Kovacic",
+          "shirtNumber": 8,
+          "position": "M"
+        },
+        {
+          "fullName": "Ben Chilwell",
+          "lastName": "Chilwell",
+          "shirtNumber": 21,
+          "position": "M"
+        },
+        {
+          "fullName": "Kai Havertz",
+          "lastName": "Havertz",
+          "shirtNumber": 29,
+          "position": "F"
+        },
+        {
+          "fullName": "Mykhailo Mudryk",
+          "lastName": "Mudryk",
+          "shirtNumber": 15,
+          "position": "F"
+        },
+        {
+          "fullName": "João Félix",
+          "lastName": "Félix Sequeira",
+          "shirtNumber": 11,
+          "position": "F"
+        }
+      ],
+      "lines": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10
+        ]
+      ]
+    }
   }
 }
