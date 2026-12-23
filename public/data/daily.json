@@ -44903,5 +44903,324 @@
         ]
       ]
     }
+  },
+  "2026-12-23": {
+    "list": {
+      "id": "list_premier_league_goals_country_denmark_10",
+      "category": "PREMIER_LEAGUE",
+      "format": "LIST",
+      "prompt": "Name the top 5 Danish goalscorers in Premier League history.",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/stats",
+        "retrievedAt": "2026-09-03T00:22:40.951Z"
+      },
+      "answers": [
+        {
+          "fullName": "Christian Eriksen",
+          "lastName": "Eriksen",
+          "value": 55,
+          "rank": 1
+        },
+        {
+          "fullName": "Nicklas Bendtner",
+          "lastName": "Bendtner",
+          "value": 32,
+          "rank": 2
+        },
+        {
+          "fullName": "Henrik Pedersen",
+          "lastName": "Pedersen",
+          "value": 22,
+          "rank": 3
+        },
+        {
+          "fullName": "Claus Jensen",
+          "lastName": "Jensen",
+          "value": 20,
+          "rank": 4
+        },
+        {
+          "fullName": "Rasmus Højlund",
+          "lastName": "Højlund",
+          "value": 14,
+          "rank": 5
+        }
+      ]
+    },
+    "career": {
+      "id": "career_jonny_evans",
+      "category": "PREMIER_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 54,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jonny_Evans",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "2006–2015",
+          "club": "Manchester United",
+          "appearances": 131,
+          "goals": 4
+        },
+        {
+          "years": "2006",
+          "club": "Royal Antwerp",
+          "appearances": 11,
+          "goals": 2,
+          "loan": true
+        },
+        {
+          "years": "2006–2007",
+          "club": "Sunderland",
+          "appearances": 18,
+          "goals": 1,
+          "loan": true
+        },
+        {
+          "years": "2008",
+          "club": "Sunderland",
+          "appearances": 15,
+          "goals": 0,
+          "loan": true
+        },
+        {
+          "years": "2015–2018",
+          "club": "West Bromwich Albion",
+          "appearances": 89,
+          "goals": 5
+        },
+        {
+          "years": "2018–2023",
+          "club": "Leicester City",
+          "appearances": 121,
+          "goals": 5
+        },
+        {
+          "years": "2023–2025",
+          "club": "Manchester United",
+          "appearances": 30,
+          "goals": 0
+        }
+      ],
+      "answer": {
+        "fullName": "Jonny Evans",
+        "lastName": "Evans",
+        "aliases": [
+          "Jonny",
+          "Evans"
+        ]
+      }
+    },
+    "career2": {
+      "id": "career_paul_scholes",
+      "category": "PREMIER_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 14,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paul_Scholes",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "1993–2011",
+          "club": "Manchester United",
+          "appearances": 466,
+          "goals": 102
+        },
+        {
+          "years": "2012–2013",
+          "club": "Manchester United",
+          "appearances": 33,
+          "goals": 5
+        },
+        {
+          "years": "2018",
+          "club": "Royton Town",
+          "appearances": 2,
+          "goals": 0
+        }
+      ],
+      "answer": {
+        "fullName": "Paul Scholes",
+        "lastName": "Scholes",
+        "aliases": [
+          "Paul",
+          "Scholes"
+        ]
+      }
+    },
+    "match": {
+      "id": "match_premier_league_2022-04-23_arsenal_manchester_united",
+      "category": "PREMIER_LEAGUE",
+      "format": "MATCH",
+      "prompt": "Who scored in this match?",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-10T04:04:44.112Z"
+      },
+      "match": {
+        "homeTeam": "Arsenal",
+        "awayTeam": "Manchester United",
+        "homeScore": 3,
+        "awayScore": 1,
+        "date": "2022-04-23",
+        "dateLabel": "23 April 2022"
+      },
+      "answers": [
+        {
+          "fullName": "Nuno Tavares",
+          "lastName": "Varela Tavares",
+          "goals": 1,
+          "team": "Arsenal"
+        },
+        {
+          "fullName": "Bukayo Saka",
+          "lastName": "Saka",
+          "goals": 1,
+          "team": "Arsenal"
+        },
+        {
+          "fullName": "Cristiano Ronaldo",
+          "lastName": "dos Santos Aveiro",
+          "goals": 1,
+          "team": "Manchester United"
+        },
+        {
+          "fullName": "Granit Xhaka",
+          "lastName": "Xhaka",
+          "goals": 1,
+          "team": "Arsenal"
+        }
+      ]
+    },
+    "squad": {
+      "id": "squad_premier_league_2021-12-01_aston_villa_manchester_city_away",
+      "category": "PREMIER_LEAGUE",
+      "format": "SQUAD",
+      "prompt": "Name the starting XI.",
+      "maxWrong": 6,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-20T02:59:25.884Z"
+      },
+      "squad": {
+        "team": "Manchester City",
+        "opponent": "Aston Villa",
+        "home": false,
+        "teamScore": 2,
+        "opponentScore": 1,
+        "date": "2021-12-01",
+        "dateLabel": "1 December 2021",
+        "formation": "4-2-3-1"
+      },
+      "answers": [
+        {
+          "fullName": "Ederson",
+          "lastName": "Santana de Moraes",
+          "shirtNumber": 31,
+          "position": "G"
+        },
+        {
+          "fullName": "João Cancelo",
+          "lastName": "Cavaco Cancelo",
+          "shirtNumber": 27,
+          "position": "D"
+        },
+        {
+          "fullName": "Rúben Dias",
+          "lastName": "dos Santos Gato Alves Dias",
+          "shirtNumber": 3,
+          "position": "D"
+        },
+        {
+          "fullName": "Nathan Aké",
+          "lastName": "Aké",
+          "shirtNumber": 6,
+          "position": "D"
+        },
+        {
+          "fullName": "Oleksandr Zinchenko",
+          "lastName": "Zinchenko",
+          "shirtNumber": 11,
+          "position": "D"
+        },
+        {
+          "fullName": "Fernandinho",
+          "lastName": "Rosa",
+          "shirtNumber": 25,
+          "position": "M"
+        },
+        {
+          "fullName": "Rodri",
+          "lastName": "Hernández Cascante",
+          "shirtNumber": 16,
+          "position": "M"
+        },
+        {
+          "fullName": "Riyad Mahrez",
+          "lastName": "Mahrez",
+          "shirtNumber": 26,
+          "position": "M"
+        },
+        {
+          "fullName": "Bernardo Silva",
+          "lastName": "Mota Veiga de Carvalho e Silva",
+          "shirtNumber": 20,
+          "position": "M"
+        },
+        {
+          "fullName": "Raheem Sterling",
+          "lastName": "Sterling",
+          "shirtNumber": 7,
+          "position": "M"
+        },
+        {
+          "fullName": "Gabriel Jesus",
+          "lastName": "de Jesus",
+          "shirtNumber": 9,
+          "position": "F"
+        }
+      ],
+      "lines": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8,
+          9
+        ],
+        [
+          10
+        ]
+      ]
+    }
   }
 }
