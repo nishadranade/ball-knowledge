@@ -45222,5 +45222,338 @@
         ]
       ]
     }
+  },
+  "2026-12-24": {
+    "list": {
+      "id": "list_premier_league_stat_tackles_2020_21_10",
+      "category": "PREMIER_LEAGUE",
+      "format": "LIST",
+      "prompt": "Name the top 5 players with the most tackles in the Premier League in the 2020/21 season.",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/stats",
+        "retrievedAt": "2026-09-03T03:48:51.222Z"
+      },
+      "answers": [
+        {
+          "fullName": "Yves Bissouma",
+          "lastName": "Bissouma",
+          "value": 68,
+          "rank": 1
+        },
+        {
+          "fullName": "Wilfred Ndidi",
+          "lastName": "Ndidi",
+          "value": 63,
+          "rank": 2
+        },
+        {
+          "fullName": "Luke Ayling",
+          "lastName": "Ayling",
+          "value": 61,
+          "rank": 3
+        },
+        {
+          "fullName": "Aaron Wan-Bissaka",
+          "lastName": "Wan-Bissaka",
+          "value": 54,
+          "rank": 4
+        },
+        {
+          "fullName": "Kyle Walker-Peters",
+          "lastName": "Walker-Peters",
+          "value": 53,
+          "rank": 5
+        }
+      ]
+    },
+    "career": {
+      "id": "career_xabi_alonso",
+      "category": "PREMIER_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 57,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Xabi_Alonso",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "1999–2000",
+          "club": "Real Sociedad B",
+          "appearances": 39,
+          "goals": 2
+        },
+        {
+          "years": "1999–2004",
+          "club": "Real Sociedad",
+          "appearances": 114,
+          "goals": 9
+        },
+        {
+          "years": "2000–2001",
+          "club": "Eibar",
+          "appearances": 14,
+          "goals": 0,
+          "loan": true
+        },
+        {
+          "years": "2004–2009",
+          "club": "Liverpool",
+          "appearances": 143,
+          "goals": 15
+        },
+        {
+          "years": "2009–2014",
+          "club": "Real Madrid",
+          "appearances": 158,
+          "goals": 4
+        },
+        {
+          "years": "2014–2017",
+          "club": "Bayern Munich",
+          "appearances": 79,
+          "goals": 5
+        }
+      ],
+      "answer": {
+        "fullName": "Xabi Alonso",
+        "lastName": "Alonso",
+        "aliases": [
+          "Xabi",
+          "Alonso"
+        ]
+      }
+    },
+    "career2": {
+      "id": "career_h_ctor_herrera",
+      "category": "CHAMPIONS_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 100,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Héctor_Herrera",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "2011–2013",
+          "club": "Pachuca",
+          "appearances": 52,
+          "goals": 2
+        },
+        {
+          "years": "2013–2014",
+          "club": "Porto B",
+          "appearances": 8,
+          "goals": 0
+        },
+        {
+          "years": "2013–2019",
+          "club": "Porto",
+          "appearances": 164,
+          "goals": 26
+        },
+        {
+          "years": "2019–2022",
+          "club": "Atlético Madrid",
+          "appearances": 58,
+          "goals": 1
+        },
+        {
+          "years": "2022–2024",
+          "club": "Houston Dynamo",
+          "appearances": 62,
+          "goals": 5
+        },
+        {
+          "years": "2025",
+          "club": "Toluca",
+          "appearances": 34,
+          "goals": 1
+        },
+        {
+          "years": "2026–",
+          "club": "Houston Dynamo",
+          "appearances": 14,
+          "goals": 2
+        }
+      ],
+      "answer": {
+        "fullName": "Héctor Herrera",
+        "lastName": "Herrera",
+        "aliases": [
+          "Héctor",
+          "Herrera"
+        ]
+      }
+    },
+    "match": {
+      "id": "match_premier_league_2022-04-10_manchester_city_liverpool",
+      "category": "PREMIER_LEAGUE",
+      "format": "MATCH",
+      "prompt": "Who scored in this match?",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-10T04:04:44.112Z"
+      },
+      "match": {
+        "homeTeam": "Manchester City",
+        "awayTeam": "Liverpool",
+        "homeScore": 2,
+        "awayScore": 2,
+        "date": "2022-04-10",
+        "dateLabel": "10 April 2022"
+      },
+      "answers": [
+        {
+          "fullName": "Kevin De Bruyne",
+          "lastName": "De Bruyne",
+          "goals": 1,
+          "team": "Manchester City"
+        },
+        {
+          "fullName": "Diogo Jota",
+          "lastName": "Teixeira da Silva",
+          "goals": 1,
+          "team": "Liverpool"
+        },
+        {
+          "fullName": "Gabriel Jesus",
+          "lastName": "de Jesus",
+          "goals": 1,
+          "team": "Manchester City"
+        },
+        {
+          "fullName": "Sadio Mané",
+          "lastName": "Mané",
+          "goals": 1,
+          "team": "Liverpool"
+        }
+      ]
+    },
+    "squad": {
+      "id": "squad_premier_league_2021-09-25_brentford_liverpool_away",
+      "category": "PREMIER_LEAGUE",
+      "format": "SQUAD",
+      "prompt": "Name the starting XI.",
+      "maxWrong": 6,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-20T02:59:25.884Z"
+      },
+      "squad": {
+        "team": "Liverpool",
+        "opponent": "Brentford",
+        "home": false,
+        "teamScore": 3,
+        "opponentScore": 3,
+        "date": "2021-09-25",
+        "dateLabel": "25 September 2021",
+        "formation": "4-3-3"
+      },
+      "answers": [
+        {
+          "fullName": "Alisson Becker",
+          "lastName": "Becker",
+          "shirtNumber": 1,
+          "position": "G"
+        },
+        {
+          "fullName": "Trent Alexander-Arnold",
+          "lastName": "Alexander-Arnold",
+          "shirtNumber": 66,
+          "position": "D"
+        },
+        {
+          "fullName": "Joël Matip",
+          "lastName": "Matip",
+          "shirtNumber": 32,
+          "position": "D"
+        },
+        {
+          "fullName": "Virgil van Dijk",
+          "lastName": "van Dijk",
+          "shirtNumber": 4,
+          "position": "D"
+        },
+        {
+          "fullName": "Andy Robertson",
+          "lastName": "Robertson",
+          "shirtNumber": 26,
+          "position": "D"
+        },
+        {
+          "fullName": "Jordan Henderson",
+          "lastName": "Henderson",
+          "shirtNumber": 14,
+          "position": "M"
+        },
+        {
+          "fullName": "Fabinho",
+          "lastName": "Tavares",
+          "shirtNumber": 3,
+          "position": "M"
+        },
+        {
+          "fullName": "Curtis Jones",
+          "lastName": "Jones",
+          "shirtNumber": 17,
+          "position": "M"
+        },
+        {
+          "fullName": "Mohamed Salah",
+          "lastName": "Salah Hamed Mahrous Ghaly",
+          "shirtNumber": 11,
+          "position": "F"
+        },
+        {
+          "fullName": "Diogo Jota",
+          "lastName": "Teixeira da Silva",
+          "shirtNumber": 20,
+          "position": "F"
+        },
+        {
+          "fullName": "Sadio Mané",
+          "lastName": "Mané",
+          "shirtNumber": 10,
+          "position": "F"
+        }
+      ],
+      "lines": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6,
+          7
+        ],
+        [
+          8,
+          9,
+          10
+        ]
+      ]
+    }
   }
 }
