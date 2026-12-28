@@ -46548,5 +46548,348 @@
         ]
       ]
     }
+  },
+  "2026-12-28": {
+    "list": {
+      "id": "list_premier_league_cleansheets_club_crystal_palace_5",
+      "category": "PREMIER_LEAGUE",
+      "format": "LIST",
+      "prompt": "Name the top 5 clean-sheet keepers for Crystal Palace in the Premier League.",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/stats",
+        "retrievedAt": "2026-09-03T00:22:40.951Z"
+      },
+      "answers": [
+        {
+          "fullName": "Vicente Guaita",
+          "lastName": "Guaita",
+          "value": 42,
+          "rank": 1
+        },
+        {
+          "fullName": "Wayne Hennessey",
+          "lastName": "Hennessey",
+          "value": 28,
+          "rank": 2
+        },
+        {
+          "fullName": "Dean Henderson",
+          "lastName": "Henderson",
+          "value": 26,
+          "rank": 3
+        },
+        {
+          "fullName": "Nigel Martyn",
+          "lastName": "Martyn",
+          "value": 25,
+          "rank": 4
+        },
+        {
+          "fullName": "Julian Speroni",
+          "lastName": "Speroni",
+          "value": 20,
+          "rank": 5
+        }
+      ]
+    },
+    "career": {
+      "id": "career_david_silva",
+      "category": "PREMIER_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 8,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/David_Silva",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "2003–2004",
+          "club": "Valencia B",
+          "appearances": 14,
+          "goals": 1
+        },
+        {
+          "years": "2004–2010",
+          "club": "Valencia",
+          "appearances": 119,
+          "goals": 21
+        },
+        {
+          "years": "2004–2005",
+          "club": "Eibar",
+          "appearances": 35,
+          "goals": 4,
+          "loan": true
+        },
+        {
+          "years": "2005–2006",
+          "club": "Celta",
+          "appearances": 34,
+          "goals": 4,
+          "loan": true
+        },
+        {
+          "years": "2010–2020",
+          "club": "Manchester City",
+          "appearances": 309,
+          "goals": 60
+        },
+        {
+          "years": "2020–2023",
+          "club": "Real Sociedad",
+          "appearances": 74,
+          "goals": 6
+        }
+      ],
+      "answer": {
+        "fullName": "David Silva",
+        "lastName": "Silva",
+        "aliases": [
+          "David",
+          "Silva"
+        ]
+      }
+    },
+    "career2": {
+      "id": "career_steven_davis",
+      "category": "PREMIER_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 149,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Steven_Davis",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "2004–2007",
+          "club": "Aston Villa",
+          "appearances": 91,
+          "goals": 5
+        },
+        {
+          "years": "2007–2008",
+          "club": "Fulham",
+          "appearances": 22,
+          "goals": 0
+        },
+        {
+          "years": "2008",
+          "club": "Rangers",
+          "appearances": 12,
+          "goals": 0,
+          "loan": true
+        },
+        {
+          "years": "2008–2012",
+          "club": "Rangers",
+          "appearances": 140,
+          "goals": 18
+        },
+        {
+          "years": "2012–2019",
+          "club": "Southampton",
+          "appearances": 193,
+          "goals": 12
+        },
+        {
+          "years": "2019",
+          "club": "Rangers",
+          "appearances": 14,
+          "goals": 0,
+          "loan": true
+        },
+        {
+          "years": "2019–2024",
+          "club": "Rangers",
+          "appearances": 85,
+          "goals": 1
+        }
+      ],
+      "answer": {
+        "fullName": "Steven Davis",
+        "lastName": "Davis",
+        "aliases": [
+          "Steven",
+          "Davis"
+        ]
+      }
+    },
+    "match": {
+      "id": "match_champions_league_2022-04-13_liverpool_benfica",
+      "category": "CHAMPIONS_LEAGUE",
+      "format": "MATCH",
+      "prompt": "Who scored in this match?",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-10T04:04:44.112Z"
+      },
+      "match": {
+        "homeTeam": "Liverpool",
+        "awayTeam": "Benfica",
+        "homeScore": 3,
+        "awayScore": 3,
+        "date": "2022-04-13",
+        "dateLabel": "13 April 2022",
+        "round": "Quarter-Finals, second leg"
+      },
+      "answers": [
+        {
+          "fullName": "Ibrahima Konaté",
+          "lastName": "Konaté",
+          "goals": 1,
+          "team": "Liverpool"
+        },
+        {
+          "fullName": "Gonçalo Ramos",
+          "lastName": "Matias Ramos",
+          "goals": 1,
+          "team": "Benfica"
+        },
+        {
+          "fullName": "Roberto Firmino",
+          "lastName": "Barbosa de Oliveira",
+          "goals": 2,
+          "team": "Liverpool"
+        },
+        {
+          "fullName": "Roman Yaremchuk",
+          "lastName": "Yaremchuk",
+          "goals": 1,
+          "team": "Benfica"
+        },
+        {
+          "fullName": "Darwin Núñez",
+          "lastName": "Núñez",
+          "goals": 1,
+          "team": "Benfica"
+        }
+      ]
+    },
+    "squad": {
+      "id": "squad_premier_league_2022-04-19_liverpool_manchester_united_home",
+      "category": "PREMIER_LEAGUE",
+      "format": "SQUAD",
+      "prompt": "Name the starting XI.",
+      "maxWrong": 6,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-20T02:59:25.884Z"
+      },
+      "squad": {
+        "team": "Liverpool",
+        "opponent": "Manchester United",
+        "home": true,
+        "teamScore": 4,
+        "opponentScore": 0,
+        "date": "2022-04-19",
+        "dateLabel": "19 April 2022",
+        "formation": "4-3-3"
+      },
+      "answers": [
+        {
+          "fullName": "Alisson Becker",
+          "lastName": "Becker",
+          "shirtNumber": 1,
+          "position": "G"
+        },
+        {
+          "fullName": "Trent Alexander-Arnold",
+          "lastName": "Alexander-Arnold",
+          "shirtNumber": 66,
+          "position": "D"
+        },
+        {
+          "fullName": "Joël Matip",
+          "lastName": "Matip",
+          "shirtNumber": 32,
+          "position": "D"
+        },
+        {
+          "fullName": "Virgil van Dijk",
+          "lastName": "van Dijk",
+          "shirtNumber": 4,
+          "position": "D"
+        },
+        {
+          "fullName": "Andy Robertson",
+          "lastName": "Robertson",
+          "shirtNumber": 26,
+          "position": "D"
+        },
+        {
+          "fullName": "Jordan Henderson",
+          "lastName": "Henderson",
+          "shirtNumber": 14,
+          "position": "M"
+        },
+        {
+          "fullName": "Fabinho",
+          "lastName": "Tavares",
+          "shirtNumber": 3,
+          "position": "M"
+        },
+        {
+          "fullName": "Thiago Alcântara",
+          "lastName": "Alcântara",
+          "shirtNumber": 6,
+          "position": "M"
+        },
+        {
+          "fullName": "Mohamed Salah",
+          "lastName": "Salah Hamed Mahrous Ghaly",
+          "shirtNumber": 11,
+          "position": "F"
+        },
+        {
+          "fullName": "Sadio Mané",
+          "lastName": "Mané",
+          "shirtNumber": 10,
+          "position": "F"
+        },
+        {
+          "fullName": "Luis Díaz",
+          "lastName": "Díaz",
+          "shirtNumber": 23,
+          "position": "F"
+        }
+      ],
+      "lines": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6,
+          7
+        ],
+        [
+          8,
+          9,
+          10
+        ]
+      ]
+    }
   }
 }
