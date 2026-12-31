@@ -47536,5 +47536,342 @@
         ]
       ]
     }
+  },
+  "2026-12-31": {
+    "list": {
+      "id": "list_premier_league_assists_club_newcastle_united_10",
+      "category": "PREMIER_LEAGUE",
+      "format": "LIST",
+      "prompt": "Name the top 5 assist providers for Newcastle United in the Premier League.",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/stats",
+        "retrievedAt": "2026-09-03T00:22:40.951Z"
+      },
+      "answers": [
+        {
+          "fullName": "Nolberto Solano",
+          "lastName": "Solano",
+          "value": 54,
+          "rank": 1
+        },
+        {
+          "fullName": "Alan Shearer",
+          "lastName": "Shearer",
+          "value": 36,
+          "rank": 2
+        },
+        {
+          "fullName": "Robert Lee",
+          "lastName": "Lee",
+          "value": 31,
+          "rank": 3
+        },
+        {
+          "fullName": "Jacob Murphy",
+          "lastName": "Murphy",
+          "value": 30,
+          "rank": 4
+        },
+        {
+          "fullName": "Laurent Robert",
+          "lastName": "Robert",
+          "value": 29,
+          "rank": 5
+        }
+      ]
+    },
+    "career": {
+      "id": "career_john_terry",
+      "category": "PREMIER_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 2,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_Terry",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "1998–2017",
+          "club": "Chelsea",
+          "appearances": 492,
+          "goals": 41
+        },
+        {
+          "years": "2000",
+          "club": "Nottingham Forest",
+          "appearances": 6,
+          "goals": 0,
+          "loan": true
+        },
+        {
+          "years": "2017–2018",
+          "club": "Aston Villa",
+          "appearances": 32,
+          "goals": 1
+        }
+      ],
+      "answer": {
+        "fullName": "John Terry",
+        "lastName": "Terry",
+        "aliases": [
+          "John",
+          "Terry"
+        ]
+      }
+    },
+    "career2": {
+      "id": "career_robert_lewandowski",
+      "category": "CHAMPIONS_LEAGUE",
+      "format": "CAREER_PATH",
+      "prompt": "Which player had this career?",
+      "maxWrong": 2,
+      "difficulty": "STANDARD",
+      "bestRank": 15,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Robert_Lewandowski",
+        "retrievedAt": "2026-07-30T15:00:22.622Z"
+      },
+      "career": [
+        {
+          "years": "2005",
+          "club": "Delta Warsaw",
+          "appearances": 17,
+          "goals": 4
+        },
+        {
+          "years": "2005–2006",
+          "club": "Legia Warsaw II",
+          "appearances": 13,
+          "goals": 2
+        },
+        {
+          "years": "2006",
+          "club": "Znicz Pruszków II",
+          "appearances": 4,
+          "goals": 8
+        },
+        {
+          "years": "2006–2008",
+          "club": "Znicz Pruszków",
+          "appearances": 59,
+          "goals": 36
+        },
+        {
+          "years": "2008–2010",
+          "club": "Lech Poznań",
+          "appearances": 58,
+          "goals": 32
+        },
+        {
+          "years": "2010–2014",
+          "club": "Borussia Dortmund",
+          "appearances": 131,
+          "goals": 74
+        },
+        {
+          "years": "2014–2022",
+          "club": "Bayern Munich",
+          "appearances": 253,
+          "goals": 238
+        },
+        {
+          "years": "2022–2026",
+          "club": "Barcelona",
+          "appearances": 134,
+          "goals": 83
+        },
+        {
+          "years": "2026–",
+          "club": "Chicago Fire",
+          "appearances": 2,
+          "goals": 0
+        }
+      ],
+      "answer": {
+        "fullName": "Robert Lewandowski",
+        "lastName": "Lewandowski",
+        "aliases": [
+          "Robert",
+          "Lewandowski"
+        ]
+      }
+    },
+    "match": {
+      "id": "match_champions_league_2024-04-09_real_madrid_manchester_city",
+      "category": "CHAMPIONS_LEAGUE",
+      "format": "MATCH",
+      "prompt": "Who scored in this match?",
+      "maxWrong": 3,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-10T04:04:44.112Z"
+      },
+      "match": {
+        "homeTeam": "Real Madrid",
+        "awayTeam": "Manchester City",
+        "homeScore": 3,
+        "awayScore": 3,
+        "date": "2024-04-09",
+        "dateLabel": "9 April 2024",
+        "round": "Quarter-Finals, first leg"
+      },
+      "answers": [
+        {
+          "fullName": "Bernardo Silva",
+          "lastName": "Mota Veiga de Carvalho e Silva",
+          "goals": 1,
+          "team": "Manchester City"
+        },
+        {
+          "fullName": "Rodrygo",
+          "lastName": "Silva de Goes",
+          "goals": 1,
+          "team": "Real Madrid"
+        },
+        {
+          "fullName": "Phil Foden",
+          "lastName": "Foden",
+          "goals": 1,
+          "team": "Manchester City"
+        },
+        {
+          "fullName": "Josko Gvardiol",
+          "lastName": "Gvardiol",
+          "goals": 1,
+          "team": "Manchester City"
+        },
+        {
+          "fullName": "Federico Valverde",
+          "lastName": "Valverde",
+          "goals": 1,
+          "team": "Real Madrid"
+        }
+      ],
+      "ownGoals": 1
+    },
+    "squad": {
+      "id": "squad_premier_league_2023-09-30_wolverhampton_wanderers_manchester_city_away",
+      "category": "PREMIER_LEAGUE",
+      "format": "SQUAD",
+      "prompt": "Name the starting XI.",
+      "maxWrong": 6,
+      "difficulty": "STANDARD",
+      "source": {
+        "name": "Premier League",
+        "url": "https://www.premierleague.com/results",
+        "retrievedAt": "2026-08-20T02:59:25.884Z"
+      },
+      "squad": {
+        "team": "Manchester City",
+        "opponent": "Wolverhampton Wanderers",
+        "home": false,
+        "teamScore": 1,
+        "opponentScore": 2,
+        "date": "2023-09-30",
+        "dateLabel": "30 September 2023",
+        "formation": "4-2-3-1"
+      },
+      "answers": [
+        {
+          "fullName": "Ederson",
+          "lastName": "Santana de Moraes",
+          "shirtNumber": 31,
+          "position": "G"
+        },
+        {
+          "fullName": "Kyle Walker",
+          "lastName": "Walker",
+          "shirtNumber": 2,
+          "position": "D"
+        },
+        {
+          "fullName": "Manuel Akanji",
+          "lastName": "Akanji",
+          "shirtNumber": 25,
+          "position": "D"
+        },
+        {
+          "fullName": "Rúben Dias",
+          "lastName": "dos Santos Gato Alves Dias",
+          "shirtNumber": 3,
+          "position": "D"
+        },
+        {
+          "fullName": "Nathan Aké",
+          "lastName": "Aké",
+          "shirtNumber": 6,
+          "position": "D"
+        },
+        {
+          "fullName": "Matheus Nunes",
+          "lastName": "Nunes",
+          "shirtNumber": 27,
+          "position": "M"
+        },
+        {
+          "fullName": "Mateo Kovacic",
+          "lastName": "Kovacic",
+          "shirtNumber": 8,
+          "position": "M"
+        },
+        {
+          "fullName": "Phil Foden",
+          "lastName": "Foden",
+          "shirtNumber": 47,
+          "position": "M"
+        },
+        {
+          "fullName": "Julián Alvarez",
+          "lastName": "Alvarez",
+          "shirtNumber": 19,
+          "position": "M"
+        },
+        {
+          "fullName": "Jérémy Doku",
+          "lastName": "Doku",
+          "shirtNumber": 11,
+          "position": "M"
+        },
+        {
+          "fullName": "Erling Haaland",
+          "lastName": "Haaland",
+          "shirtNumber": 9,
+          "position": "F"
+        }
+      ],
+      "lines": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8,
+          9
+        ],
+        [
+          10
+        ]
+      ]
+    }
   }
 }
